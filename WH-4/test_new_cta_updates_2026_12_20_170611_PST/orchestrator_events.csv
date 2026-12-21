@@ -1,0 +1,14 @@
+timestamp_pacific,test_elapsed_seconds,event_id,event,status,details
+2026-12-20T17:06:11.448-08:00,0.001,,run_created,ok,"{""run_directory"":""/home/pi/conformance_testing_team/saved_data/conformance_runs/WH-4/test_new_cta_updates_2026_12_20_170611_PST"",""water_output_enabled"":true,""automatic_outside_communication"":true,""outside_communication_heartbeat_enabled"":true,""controller_outside_comm_mode"":""auto""}"
+2026-12-20T17:06:11.652-08:00,0.205,,power_monitor,ready,"{""pid"":3538}"
+2026-12-20T17:06:12.693-08:00,1.246,,cta_controller,started,"{""pid"":3539}"
+2026-12-20T17:06:12.694-08:00,-14.305,,test_start_scheduled,pending,"{""test_start_pacific"":""2026-12-20T17:06:27.000-08:00""}"
+2026-12-20T17:06:27.168-08:00,0.169,,test_started,ok,{}
+2026-12-20T17:07:27.012-08:00,60.013,water_draw_1,water_draw_started,started,"{""pid"":3568,""draw_type"":""volume"",""target_volume_gal"":5.0,""temp_drop_f"":null}"
+2026-12-20T17:09:53.007-08:00,206.008,water_draw_1,water_draw_completed,ok,"{""return_code"":0}"
+2026-12-20T17:18:27.069-08:00,720.070,water_draw_2,water_draw_started,started,"{""pid"":3621,""draw_type"":""volume"",""target_volume_gal"":9.0,""temp_drop_f"":null}"
+2026-12-20T17:22:59.406-08:00,992.407,water_draw_2,water_draw_completed,ok,"{""return_code"":0}"
+2026-12-20T17:50:27.090-08:00,2640.091,,cta_return_to_normal,requested,{}
+2026-12-20T17:50:58.005-08:00,2671.006,,cta_return_to_normal,completed,"{""return_code"":0}"
+2026-12-20T17:50:58.071-08:00,2671.071,,power_monitor_shutdown,stopped,{}
+2026-12-20T17:50:58.071-08:00,2671.072,,run_finished,completed,{}

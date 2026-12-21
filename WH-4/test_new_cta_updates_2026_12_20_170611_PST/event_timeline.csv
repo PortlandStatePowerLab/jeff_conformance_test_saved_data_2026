@@ -1,0 +1,30 @@
+phase,timestamp_pacific,time_after_command,time_after_previous,milestone,observation,source
+ALU,2026-12-20 17:06:28.103000,0:00,0:00,Command accepted,Accepted,CTA
+ALU,2026-12-20 17:06:43.790000,0:16,0:16,Expected operational state first observed,State 3: Running Heightened (expected 3 or 6),CTA state poll
+ALU,2026-12-20 17:07:27.012000,0:59,0:43,water_draw_1 started,Target 5.00 gal,Water draw
+ALU,2026-12-20 17:08:08.253000,1:40,0:41,Compressor ramp started,"0.79 A, 185 W (inferred)",Power monitor
+ALU,2026-12-20 17:08:12.267000,1:44,0:04,Compressor started,"1.02 A, 244 W (inferred)",Power monitor
+ALU,2026-12-20 17:09:53.007000,3:25,1:41,water_draw_1 completed,Measured 5.00 gal,Water draw
+ALU,2026-12-20 17:10:14,3:46,0:21,EnergyTake first changed,3579 to 3667 Wh,Commodity poll
+Shed,2026-12-20 17:10:27.403000,0:00,0:13,Command accepted,Accepted,CTA
+Shed,2026-12-20 17:10:30.033000,0:03,0:03,Fan/load stopped,"0.05 A, 13 W (inferred)",Power monitor
+Shed,2026-12-20 17:10:43.750000,0:16,0:14,Expected operational state first observed,State 4: Idle Curtailed (expected 2 or 4),CTA state poll
+Shed,2026-12-20 17:12:14,1:47,1:30,EnergyTake first changed,3667 to 3711 Wh,Commodity poll
+Normal 1,2026-12-20 17:14:27.371000,0:00,2:13,Command accepted,Accepted,CTA
+Normal 1,2026-12-20 17:14:43.630000,0:16,0:16,Expected operational state first observed,State 0: Idle Normal (expected 0 or 1),CTA state poll
+Normal 1,2026-12-20 17:18:27.069000,4:00,3:43,water_draw_2 started,Target 9.00 gal,Water draw
+CP,2026-12-20 17:18:27.352000,0:00,0:00,Command accepted,Accepted,CTA
+CP,2026-12-20 17:18:44.633000,0:17,0:17,Expected operational state first observed,State 4: Idle Curtailed (expected 2 or 4),CTA state poll
+CP,2026-12-20 17:20:14,1:47,1:29,EnergyTake first changed,3733 to 3777 Wh,Commodity poll
+GE,2026-12-20 17:22:27.383000,0:00,2:13,Command accepted,Accepted,CTA
+GE,2026-12-20 17:22:43.669000,0:16,0:16,Expected operational state first observed,State 4: Idle Curtailed (expected 2 or 4),CTA state poll
+GE,2026-12-20 17:22:59.406000,0:32,0:16,water_draw_2 completed,Measured 9.01 gal,Water draw
+GE,2026-12-20 17:24:14,1:47,1:15,EnergyTake first changed,4948 to 5479 Wh,Commodity poll
+Load Up,2026-12-20 17:26:27.396000,0:00,2:13,Command accepted,Accepted,CTA
+Load Up,2026-12-20 17:26:43.658000,0:16,0:16,Expected operational state first observed,State 3: Running Heightened (expected 3 or 6),CTA state poll
+Load Up,2026-12-20 17:28:06.841000,1:39,1:23,Compressor ramp started,"0.58 A, 135 W (inferred)",Power monitor
+Load Up,2026-12-20 17:28:08.847000,1:41,0:02,Compressor started,"1.11 A, 271 W (inferred)",Power monitor
+Load Up,2026-12-20 17:32:13,5:46,4:04,EnergyTake first changed,5766 to 5722 Wh,Commodity poll
+Normal 2,2026-12-20 17:40:27.671000,0:00,8:15,Command accepted,Accepted,CTA
+Normal 2,2026-12-20 17:40:44.027000,0:16,0:16,Expected operational state first observed,State 1: Running Normal (expected 0 or 1),CTA state poll
+Normal 2,2026-12-20 17:42:13,1:45,1:29,EnergyTake first changed,5324 to 5280 Wh,Commodity poll
