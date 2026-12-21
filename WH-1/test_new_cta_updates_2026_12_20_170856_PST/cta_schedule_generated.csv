@@ -1,0 +1,8 @@
+# time,command,argument,event_id,value,units,efficiency
+1797815352,a,65535,advanced_load_up_1,5,2,
+1797815592,s,0,shed_1,,,
+1797815832,e,0,run_normal_1,,,
+1797816072,c,0,critical_peak_1,,,
+1797816312,g,0,grid_emergency_1,,,
+1797816552,l,0,load_up_1,,,
+1797817392,e,0,run_normal_2,,,
