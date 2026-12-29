@@ -1,0 +1,26 @@
+phase,timestamp_pacific,time_after_command,time_after_previous,milestone,observation,source
+ALU 1,2026-12-29 00:16:29.838000,0:00,0:00,Command accepted,Accepted,CTA
+ALU 1,2026-12-29 00:16:45.754000,0:16,0:16,Expected operational state first observed,State 3: Running Heightened (expected 3 or 6),CTA state poll
+ALU 1,2026-12-29 00:18:09.446000,1:40,1:24,Compressor ramp started,"0.87 A, 207 W (inferred)",Power monitor
+ALU 1,2026-12-29 00:18:10.453000,1:41,0:01,Compressor started,"1.07 A, 260 W (inferred)",Power monitor
+ALU 1,2026-12-29 00:27:15,10:45,9:05,EnergyTake first changed,3225 to 3181 Wh,Commodity poll
+ALU 1,2026-12-29 02:39:16.697000,2:22:47,2:12:02,Operational state changed,State 6: Idle Heightened (expected),CTA state poll
+ALU 1,2026-12-29 02:39:19.555000,2:22:50,0:03,Fan/load stopped,"0.00 A, 9 W (inferred)",Power monitor
+Shed,2026-12-29 02:46:29.328000,0:00,7:10,Command accepted,Accepted,CTA
+Shed,2026-12-29 02:46:45.831000,0:17,0:17,Expected operational state first observed,State 4: Idle Curtailed (expected 2 or 4),CTA state poll
+Shed,2026-12-29 03:16:29.200000,30:00,29:43,water_draw_1 started,Target 15.00 gal,Water draw
+Shed,2026-12-29 03:22:16,35:47,5:47,EnergyTake first changed,0 to 66 Wh,Commodity poll
+Shed,2026-12-29 03:25:31.494000,39:02,3:15,water_draw_1 completed,Measured 15.01 gal,Water draw
+Shed,2026-12-29 03:46:29.069000,1:00:00,20:58,water_draw_2 started,Target 2.00 gal,Water draw
+Shed,2026-12-29 03:47:39.963000,1:01:11,1:11,water_draw_2 completed,Measured 2.01 gal,Water draw
+Shed,2026-12-29 04:56:29.089000,2:10:00,1:08:49,water_draw_3 started,Target 9.00 gal,Water draw
+Shed,2026-12-29 05:01:52.209000,2:15:23,5:23,water_draw_3 completed,Measured 9.01 gal,Water draw
+ALU 2,2026-12-29 05:56:30.096000,0:00,54:38,Command accepted,Accepted,CTA
+ALU 2,2026-12-29 05:56:46.242000,0:16,0:16,Expected operational state first observed,State 3: Running Heightened (expected 3 or 6),CTA state poll
+ALU 2,2026-12-29 05:58:09.738000,1:40,1:23,Compressor ramp started,"0.90 A, 219 W (inferred)",Power monitor
+ALU 2,2026-12-29 05:58:10.745000,1:41,0:01,Compressor started,"1.04 A, 256 W (inferred)",Power monitor
+ALU 2,2026-12-29 06:01:16,4:46,3:05,EnergyTake first changed,5633 to 5589 Wh,Commodity poll
+Normal,2026-12-29 06:56:29.463000,0:00,55:13,Command accepted,Accepted,CTA
+Normal,2026-12-29 06:56:32.179000,0:03,0:03,Fan/load stopped,"0.11 A, 24 W (inferred)",Power monitor
+Normal,2026-12-29 06:56:45.949000,0:16,0:14,Expected operational state first observed,State 0: Idle Normal (expected 0 or 1),CTA state poll
+Normal,2026-12-29 06:59:16,2:47,2:30,EnergyTake first changed,3358 to 3291 Wh,Commodity poll
