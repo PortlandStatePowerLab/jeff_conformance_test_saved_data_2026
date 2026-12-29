@@ -1,0 +1,3 @@
+POWER_MONITOR_READY {"output_csv": "/home/pi/conformance_testing_team/saved_data/conformance_runs/WH-4/conformance_test_schedule_main_2026_12_10_184204_PST/power.csv", "timestamp_pacific": "2026-12-10T18:42:04.724-08:00"}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-10T18:42:04.726-08:00", "status": "ok", "reasons": ["initial_sample"]}
+POWER_MONITOR_STOPPED {"output_csv": "/home/pi/conformance_testing_team/saved_data/conformance_runs/WH-4/conformance_test_schedule_main_2026_12_10_184204_PST/power.csv", "timestamp_pacific": "2026-12-10T18:42:13.583-08:00"}
