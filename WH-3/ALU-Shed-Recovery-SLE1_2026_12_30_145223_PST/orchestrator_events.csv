@@ -1,0 +1,16 @@
+timestamp_pacific,test_elapsed_seconds,event_id,event,status,details
+2026-12-30T14:52:23.722-08:00,0.000,,run_created,ok,"{""run_directory"":""/home/pi/conformance_testing_team/saved_data/conformance_runs/WH-3/ALU-Shed-Recovery-SLE1_2026_12_30_145223_PST"",""water_output_enabled"":true,""automatic_outside_communication"":true,""outside_communication_heartbeat_enabled"":true,""controller_outside_comm_mode"":""auto""}"
+2026-12-30T14:52:23.926-08:00,0.204,,power_monitor,ready,"{""pid"":29626}"
+2026-12-30T14:52:24.947-08:00,1.225,,cta_controller,started,"{""pid"":29627}"
+2026-12-30T14:52:24.947-08:00,-14.052,,test_start_scheduled,pending,"{""test_start_pacific"":""2026-12-30T14:52:39.000-08:00""}"
+2026-12-30T14:52:39.199-08:00,0.200,,test_started,ok,{}
+2026-12-30T17:52:39.029-08:00,10800.030,water_draw_1,water_draw_started,started,"{""pid"":30439,""draw_type"":""volume"",""target_volume_gal"":15.0,""temp_drop_f"":null}"
+2026-12-30T17:57:26.959-08:00,11087.960,water_draw_1,water_draw_completed,ok,"{""return_code"":0}"
+2026-12-30T18:22:39.030-08:00,12600.031,water_draw_2,water_draw_started,started,"{""pid"":30519,""draw_type"":""volume"",""target_volume_gal"":2.0,""temp_drop_f"":null}"
+2026-12-30T18:23:19.577-08:00,12640.577,water_draw_2,water_draw_completed,ok,"{""return_code"":0}"
+2026-12-30T19:32:39.172-08:00,16800.172,water_draw_3,water_draw_started,started,"{""pid"":30682,""draw_type"":""volume"",""target_volume_gal"":9.0,""temp_drop_f"":null}"
+2026-12-30T19:35:32.444-08:00,16973.445,water_draw_3,water_draw_completed,ok,"{""return_code"":0}"
+2026-12-30T21:52:39.027-08:00,25200.028,,cta_return_to_normal,requested,{}
+2026-12-30T21:53:09.933-08:00,25230.934,,cta_return_to_normal,completed,"{""return_code"":0}"
+2026-12-30T21:53:10.002-08:00,25231.003,,power_monitor_shutdown,stopped,{}
+2026-12-30T21:53:10.003-08:00,25231.003,,run_finished,completed,{}
