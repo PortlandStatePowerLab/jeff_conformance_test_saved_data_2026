@@ -1,0 +1,20 @@
+phase,timestamp_pacific,time_after_command,time_after_previous,milestone,observation,source
+ALU 1,2026-12-31 19:39:14.710000,0:00,0:00,Command rejected,Rejected: nak,CTA
+ALU 1,2026-12-31 19:39:28.926000,0:14,0:14,Operational state changed,State 0: Idle Normal (not expected; expected 3 or 6),CTA state poll
+Shed,2026-12-31 22:09:14.329000,0:00,2:29:45,Command accepted,Accepted,CTA
+Shed,2026-12-31 22:39:14.083000,30:00,30:00,water_draw_1 started,Target 15.00 gal,Water draw
+Shed,2026-12-31 22:40:59,31:45,1:45,EnergyTake first changed,525 to 600 Wh,Commodity poll
+Shed,2026-12-31 22:42:01.527000,32:47,1:03,Fan started,"0.23 A, 51 W (inferred)",Power monitor
+Shed,2026-12-31 22:43:05.881000,33:52,1:04,Compressor started,"1.09 A, 226 W (inferred)",Power monitor
+Shed,2026-12-31 22:44:13.469000,34:59,1:08,water_draw_1 completed,Measured 15.00 gal,Water draw
+Shed,2026-12-31 22:45:29.601000,36:15,1:16,Operational state changed,State 1: Running Normal (not expected; expected 2 or 4),CTA state poll
+Shed,2026-12-31 23:09:14.090000,1:00:00,23:44,water_draw_2 started,Target 2.00 gal,Water draw
+Shed,2026-12-31 23:09:55.686000,1:00:41,0:42,water_draw_2 completed,Measured 2.01 gal,Water draw
+Shed,2027-01-01 00:19:14.020000,2:10:00,1:09:18,water_draw_3 started,Target 9.00 gal,Water draw
+Shed,2027-01-01 00:22:14.265000,2:13:00,3:00,water_draw_3 completed,Measured 9.00 gal,Water draw
+ALU 2,2027-01-01 01:19:14.944000,0:00,57:01,Command rejected,Rejected: nak,CTA
+Shed,2027-01-01 01:19:14.944000,3:10:01,0:00,Expected operational state not observed,Expected 2 or 4,CTA state poll
+ALU 2,2027-01-01 01:32:29.928000,13:15,13:15,Fan/load stopped,"0.18 A, 45 W (inferred)",Power monitor
+ALU 2,2027-01-01 01:33:29.880000,14:15,1:00,Operational state changed,State 0: Idle Normal (not expected; expected 3 or 6),CTA state poll
+Normal,2027-01-01 02:19:15.157000,0:00,45:45,Command accepted,Accepted,CTA
+Normal,2027-01-01 02:19:29.330000,0:14,0:14,Expected operational state first observed,State 0: Idle Normal (expected 0 or 1),CTA state poll

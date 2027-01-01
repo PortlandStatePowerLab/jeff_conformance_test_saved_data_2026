@@ -1,0 +1,5 @@
+# time,command,argument,event_id,value,units,efficiency
+1798774754,a,65535,advanced_load_up_1,100,2,1
+1798783754,s,0,shed_1,,,
+1798795154,a,65535,advanced_load_up_2,100,2,9
+1798798754,e,0,run_normal_1,,,
