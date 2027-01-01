@@ -1,0 +1,23 @@
+phase,timestamp_pacific,time_after_command,time_after_previous,milestone,observation,source
+ALU,2026-12-20 17:09:12.880000,0:00,0:00,Command rejected,Rejected: capability_unsupported,CTA
+ALU,2026-12-20 17:10:12.131000,0:59,0:59,water_draw_1 started,Target 5.00 gal,Water draw
+ALU,2026-12-20 17:12:01.354000,2:48,1:49,water_draw_1 completed,Measured 5.01 gal,Water draw
+Shed,2026-12-20 17:13:12.558000,0:00,1:11,Command accepted,Accepted,CTA
+Shed,2026-12-20 17:13:28.779000,0:16,0:16,Expected operational state first observed,State 4: Idle Curtailed (expected 2 or 4),CTA state poll
+Normal 1,2026-12-20 17:17:12.933000,0:00,3:44,Command accepted,Accepted,CTA
+Normal 1,2026-12-20 17:17:29.153000,0:16,0:16,Expected operational state first observed,State 0: Idle Normal (expected 0 or 1),CTA state poll
+Normal 1,2026-12-20 17:21:12.137000,3:59,3:43,water_draw_2 started,Target 9.00 gal,Water draw
+CP,2026-12-20 17:21:12.330000,0:00,0:00,Command accepted,Accepted,CTA
+CP,2026-12-20 17:21:29.655000,0:17,0:17,Expected operational state first observed,State 4: Idle Curtailed (expected 2 or 4),CTA state poll
+CP,2026-12-20 17:22:58,1:46,1:28,EnergyTake first changed,0 to 375 Wh,Commodity poll
+CP,2026-12-20 17:24:46.406000,3:34,1:48,water_draw_2 completed,Measured 9.00 gal,Water draw
+GE,2026-12-20 17:25:12.720000,0:00,0:26,Command accepted,Accepted,CTA
+GE,2026-12-20 17:25:28.940000,0:16,0:16,Expected operational state first observed,State 4: Idle Curtailed (expected 2 or 4),CTA state poll
+Load Up,2026-12-20 17:29:13.109000,0:00,3:44,Command accepted,Accepted,CTA
+Load Up,2026-12-20 17:29:19.547000,0:06,0:06,Fan started,"0.23 A, 47 W (inferred)",Power monitor
+Load Up,2026-12-20 17:30:23.903000,1:11,1:04,Compressor started,"1.10 A, 118 W (inferred)",Power monitor
+Load Up,2026-12-20 17:32:00.088000,2:47,1:36,Expected operational state first observed,State 3: Running Heightened (expected 3 or 6),CTA state poll
+Load Up,2026-12-20 17:33:59,4:46,1:59,EnergyTake first changed,1500 to 1275 Wh,Commodity poll
+Normal 2,2026-12-20 17:43:12.642000,0:00,9:14,Command accepted,Accepted,CTA
+Normal 2,2026-12-20 17:43:28.863000,0:16,0:16,Expected operational state first observed,State 1: Running Normal (expected 0 or 1),CTA state poll
+Normal 2,2026-12-20 17:48:59,5:46,5:30,EnergyTake first changed,825 to 750 Wh,Commodity poll

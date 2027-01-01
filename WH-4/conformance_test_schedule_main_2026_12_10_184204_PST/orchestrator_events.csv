@@ -1,0 +1,10 @@
+timestamp_pacific,test_elapsed_seconds,event_id,event,status,details
+2026-12-10T18:42:04.535-08:00,0.000,,run_created,ok,"{""run_directory"":""/home/pi/conformance_testing_team/saved_data/conformance_runs/WH-4/conformance_test_schedule_main_2026_12_10_184204_PST"",""water_output_enabled"":false,""automatic_outside_communication"":true,""outside_communication_heartbeat_enabled"":true}"
+2026-12-10T18:42:04.740-08:00,0.205,,power_monitor,ready,"{""pid"":10001}"
+2026-12-10T18:42:05.860-08:00,1.325,,cta_controller,started,"{""pid"":10002}"
+2026-12-10T18:42:05.861-08:00,-14.139,,test_start_scheduled,pending,"{""test_start_pacific"":""2026-12-10T18:42:20.000-08:00""}"
+2026-12-10T18:42:10.254-08:00,-9.745,,run_interrupted,requested,{}
+2026-12-10T18:42:10.256-08:00,-9.744,,cta_return_to_normal,requested,{}
+2026-12-10T18:42:13.582-08:00,-6.417,,cta_return_to_normal,completed,"{""return_code"":0}"
+2026-12-10T18:42:13.648-08:00,-6.351,,power_monitor_shutdown,stopped,{}
+2026-12-10T18:42:13.649-08:00,-6.351,,run_finished,interrupted,{}

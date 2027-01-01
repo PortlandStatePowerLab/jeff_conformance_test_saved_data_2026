@@ -1,0 +1,1162 @@
+2026-12-20 17:08:57,185 INFO  [default] link ACK received: support_datalink_messages
+2026-12-20 17:08:57,186 INFO  [default] supports data link messages
+2026-12-20 17:08:57,186 INFO  [default] Message Type Supported 08 03: supported
+2026-12-20 17:08:57,345 INFO  [default] link ACK received: max_payload_request
+2026-12-20 17:08:57,441 INFO  [default] message type supported received: 3
+2026-12-20 17:08:57,441 INFO  [default] SGD maximum payload: 64 bytes
+2026-12-20 17:08:57,633 INFO  [default] link ACK received: support_intermediate_messages
+2026-12-20 17:08:57,633 INFO  [default] supports intermediate messages
+2026-12-20 17:08:57,634 INFO  [default] Message Type Supported 08 02: supported
+2026-12-20 17:08:57,729 INFO  [default] message type supported received: 2
+2026-12-20 17:08:57,921 INFO  [default] link ACK received: set_utc_time
+2026-12-20 17:08:58,033 INFO  [default] message type supported received: 2
+2026-12-20 17:08:58,033 INFO  [default] Set UTC Time reply: other_error (6)
+2026-12-20 17:08:58,225 INFO  [default] link ACK received: device_information
+2026-12-20 17:08:58,353 INFO  [default] message type supported received: 2
+2026-12-20 17:08:58,353 INFO  [default] device info response received. response code: 0 - success
+2026-12-20 17:08:58,353 INFO  [default]   CTA-2045 version: 00
+2026-12-20 17:08:58,353 INFO  [default]   device type: 3 - Water Heater - Heat Pump
+2026-12-20 17:08:58,545 WARN  [default] link NAK received for get_setpoints. Reason: Request not supported (0x7)
+2026-12-20 17:08:58,546 INFO  [default] starting commodity service...
+2026-12-20 17:08:58,546 INFO  [default] schedule processing is enabled
+2026-12-20 17:08:58,546 INFO  [default] outside communication mode is auto (4-minute refresh)
+2026-12-20 17:08:58,849 INFO  [default] link ACK received: outside_communication
+2026-12-20 17:08:58,985 INFO  [default] app ack received
+2026-12-20 17:08:59,137 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:08:59,305 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:08:59,305 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:08:59,305 INFO  [default]            source: Estimated
+2026-12-20 17:08:59,306 INFO  [default]   cumulative: 90888
+2026-12-20 17:08:59,306 INFO  [default]    inst rate: 0
+2026-12-20 17:08:59,306 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:08:59,306 INFO  [default]            source: Estimated
+2026-12-20 17:08:59,306 INFO  [default]   cumulative: 4026
+2026-12-20 17:08:59,306 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:08:59,306 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:08:59,306 INFO  [default]            source: Estimated
+2026-12-20 17:08:59,306 INFO  [default]   cumulative: 0
+2026-12-20 17:08:59,306 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:08:59,457 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:08:59,601 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:08:59,753 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+B- Reboot SGD (requires confirmation)
+a- Advanced Loadup
+C- Get all commodities
+H- Discover supported commodities and update intervals
+J- Read one commodity (diagnostic)
+c- Critical Peak Event
+e- End shed/Normal
+g- Grid Emergency
+G- Grid Guidance
+h- Request Simple Time Sync on the hour
+n- Pending Event Time
+N- Pending Event Type or cancel notice
+l- Loadup
+o- Outside Communication
+p- Request power level
+r- Present relative price
+R- Present and next relative price group
+s- Shed
+f- Get temperature offset
+F- Set temperature offset
+y- Start autonomous cycling now
+Y- Terminate autonomous cycling
+t- Get present temperature
+b- Read temperature setpoints and current offset
+m- Get User Preference Level
+M- Set User Preference Level
+d- Get Activation Status
+D- Set Activation Status (authorized use only)
+k- Get Tier
+K- Set Tier
+i- Get SGD efficiency level
+I- Set SGD efficiency level
+j- Get temperature setpoints
+w- Set temperature setpoints
+u- Customer Override
+v- Set a capability bit (0-8)
+x- Clear a capability bit (0-8)
+z- Quit and return operation to normal
+q- Quit
+enter choice: 1797815352,a,65535 (DISPATCHING)
+advanced_load_up
+Creating Advanced Load Up message...
+Setting message fields:
+Duration: 65535
+Value: 5
+Units: 2
+2026-12-20 17:09:29,068 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:09:29,204 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+2026-12-20 17:09:58,311 INFO  [default] link ACK received: set_utc_time
+2026-12-20 17:09:58,423 INFO  [default] message type supported received: 2
+2026-12-20 17:09:58,423 INFO  [default] Set UTC Time reply: success (0)
+2026-12-20 17:09:59,527 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:09:59,679 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:09:59,679 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:09:59,679 INFO  [default]            source: Estimated
+2026-12-20 17:09:59,679 INFO  [default]   cumulative: 90888
+2026-12-20 17:09:59,679 INFO  [default]    inst rate: 0
+2026-12-20 17:09:59,679 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:09:59,679 INFO  [default]            source: Estimated
+2026-12-20 17:09:59,679 INFO  [default]   cumulative: 4026
+2026-12-20 17:09:59,679 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:09:59,679 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:09:59,679 INFO  [default]            source: Estimated
+2026-12-20 17:09:59,679 INFO  [default]   cumulative: 0
+2026-12-20 17:09:59,679 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:09:59,830 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:09:59,991 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:10:00,127 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+2026-12-20 17:10:29,233 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:10:29,370 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+2026-12-20 17:10:59,484 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:10:59,637 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:10:59,637 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:10:59,637 INFO  [default]            source: Estimated
+2026-12-20 17:10:59,638 INFO  [default]   cumulative: 90888
+2026-12-20 17:10:59,638 INFO  [default]    inst rate: 0
+2026-12-20 17:10:59,638 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:10:59,638 INFO  [default]            source: Estimated
+2026-12-20 17:10:59,638 INFO  [default]   cumulative: 4026
+2026-12-20 17:10:59,638 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:10:59,638 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:10:59,638 INFO  [default]            source: Estimated
+2026-12-20 17:10:59,639 INFO  [default]   cumulative: 0
+2026-12-20 17:10:59,639 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:10:59,788 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:10:59,932 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:11:00,084 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+2026-12-20 17:11:29,191 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:11:29,343 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+2026-12-20 17:11:59,458 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:11:59,626 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:11:59,627 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:11:59,627 INFO  [default]            source: Estimated
+2026-12-20 17:11:59,627 INFO  [default]   cumulative: 90888
+2026-12-20 17:11:59,627 INFO  [default]    inst rate: 0
+2026-12-20 17:11:59,627 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:11:59,628 INFO  [default]            source: Estimated
+2026-12-20 17:11:59,628 INFO  [default]   cumulative: 4026
+2026-12-20 17:11:59,628 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:11:59,628 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:11:59,628 INFO  [default]            source: Estimated
+2026-12-20 17:11:59,628 INFO  [default]   cumulative: 0
+2026-12-20 17:11:59,628 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:11:59,778 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:11:59,922 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:12:00,074 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+2026-12-20 17:12:29,181 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:12:29,317 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+2026-12-20 17:12:59,431 INFO  [default] link ACK received: outside_communication
+2026-12-20 17:12:59,567 INFO  [default] app ack received
+2026-12-20 17:12:59,719 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:12:59,887 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:12:59,888 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:12:59,888 INFO  [default]            source: Estimated
+2026-12-20 17:12:59,888 INFO  [default]   cumulative: 90888
+2026-12-20 17:12:59,888 INFO  [default]    inst rate: 0
+2026-12-20 17:12:59,889 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:12:59,889 INFO  [default]            source: Estimated
+2026-12-20 17:12:59,889 INFO  [default]   cumulative: 4026
+2026-12-20 17:12:59,889 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:12:59,889 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:12:59,889 INFO  [default]            source: Estimated
+2026-12-20 17:12:59,889 INFO  [default]   cumulative: 0
+2026-12-20 17:12:59,889 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:13:00,039 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:13:00,199 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:13:00,335 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+1797815592,s,0 (DISPATCHING)
+shed
+2026-12-20 17:13:12,405 INFO  [default] link ACK received: shed
+2026-12-20 17:13:12,557 INFO  [default] app ack received
+2026-12-20 17:13:28,642 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:13:28,778 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:13:58,893 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:13:59,045 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:13:59,046 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:13:59,046 INFO  [default]            source: Estimated
+2026-12-20 17:13:59,046 INFO  [default]   cumulative: 90888
+2026-12-20 17:13:59,046 INFO  [default]    inst rate: 0
+2026-12-20 17:13:59,046 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:13:59,046 INFO  [default]            source: Estimated
+2026-12-20 17:13:59,046 INFO  [default]   cumulative: 4026
+2026-12-20 17:13:59,047 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:13:59,047 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:13:59,047 INFO  [default]            source: Estimated
+2026-12-20 17:13:59,047 INFO  [default]   cumulative: 0
+2026-12-20 17:13:59,047 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:13:59,197 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:13:59,357 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:13:59,493 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:14:29,607 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:14:29,744 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:14:58,850 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:14:59,019 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:14:59,019 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:14:59,020 INFO  [default]            source: Estimated
+2026-12-20 17:14:59,020 INFO  [default]   cumulative: 90888
+2026-12-20 17:14:59,020 INFO  [default]    inst rate: 0
+2026-12-20 17:14:59,020 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:14:59,020 INFO  [default]            source: Estimated
+2026-12-20 17:14:59,020 INFO  [default]   cumulative: 4026
+2026-12-20 17:14:59,020 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:14:59,020 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:14:59,021 INFO  [default]            source: Estimated
+2026-12-20 17:14:59,021 INFO  [default]   cumulative: 0
+2026-12-20 17:14:59,021 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:14:59,170 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:14:59,314 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:14:59,467 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:15:29,581 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:15:29,717 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:15:58,824 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:15:58,992 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:15:58,993 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:15:58,993 INFO  [default]            source: Estimated
+2026-12-20 17:15:58,993 INFO  [default]   cumulative: 90888
+2026-12-20 17:15:58,993 INFO  [default]    inst rate: 0
+2026-12-20 17:15:58,994 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:15:58,994 INFO  [default]            source: Estimated
+2026-12-20 17:15:58,994 INFO  [default]   cumulative: 4026
+2026-12-20 17:15:58,994 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:15:58,994 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:15:58,994 INFO  [default]            source: Estimated
+2026-12-20 17:15:58,994 INFO  [default]   cumulative: 0
+2026-12-20 17:15:58,994 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:15:59,144 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:15:59,304 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:15:59,440 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:16:29,555 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:16:29,691 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:16:58,798 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:16:58,966 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:16:58,967 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:16:58,967 INFO  [default]            source: Estimated
+2026-12-20 17:16:58,967 INFO  [default]   cumulative: 90888
+2026-12-20 17:16:58,967 INFO  [default]    inst rate: 0
+2026-12-20 17:16:58,967 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:16:58,967 INFO  [default]            source: Estimated
+2026-12-20 17:16:58,968 INFO  [default]   cumulative: 4026
+2026-12-20 17:16:58,968 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:16:58,968 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:16:58,968 INFO  [default]            source: Estimated
+2026-12-20 17:16:58,968 INFO  [default]   cumulative: 0
+2026-12-20 17:16:58,968 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:16:59,118 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:16:59,278 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:16:59,414 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:16:59,566 INFO  [default] link ACK received: outside_communication
+2026-12-20 17:16:59,702 INFO  [default] app ack received
+1797815832,e,0 (DISPATCHING)
+run_normal
+2026-12-20 17:17:12,779 INFO  [default] link ACK received: run_normal
+2026-12-20 17:17:12,932 INFO  [default] app ack received
+2026-12-20 17:17:29,016 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:17:29,153 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+2026-12-20 17:17:59,267 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:17:59,419 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:17:59,420 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:17:59,420 INFO  [default]            source: Estimated
+2026-12-20 17:17:59,420 INFO  [default]   cumulative: 90888
+2026-12-20 17:17:59,420 INFO  [default]    inst rate: 0
+2026-12-20 17:17:59,420 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:17:59,420 INFO  [default]            source: Estimated
+2026-12-20 17:17:59,421 INFO  [default]   cumulative: 4026
+2026-12-20 17:17:59,421 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:17:59,421 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:17:59,421 INFO  [default]            source: Estimated
+2026-12-20 17:17:59,421 INFO  [default]   cumulative: 0
+2026-12-20 17:17:59,421 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:17:59,571 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:17:59,731 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:17:59,867 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+2026-12-20 17:18:28,973 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:18:29,126 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+2026-12-20 17:18:59,224 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:18:59,393 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:18:59,393 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:18:59,393 INFO  [default]            source: Estimated
+2026-12-20 17:18:59,394 INFO  [default]   cumulative: 90888
+2026-12-20 17:18:59,394 INFO  [default]    inst rate: 0
+2026-12-20 17:18:59,394 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:18:59,394 INFO  [default]            source: Estimated
+2026-12-20 17:18:59,394 INFO  [default]   cumulative: 4026
+2026-12-20 17:18:59,394 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:18:59,394 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:18:59,394 INFO  [default]            source: Estimated
+2026-12-20 17:18:59,395 INFO  [default]   cumulative: 0
+2026-12-20 17:18:59,395 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:18:59,544 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:18:59,688 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:18:59,841 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+2026-12-20 17:19:28,947 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:19:29,099 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+2026-12-20 17:19:59,214 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:19:59,366 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:19:59,367 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:19:59,367 INFO  [default]            source: Estimated
+2026-12-20 17:19:59,367 INFO  [default]   cumulative: 90888
+2026-12-20 17:19:59,367 INFO  [default]    inst rate: 0
+2026-12-20 17:19:59,367 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:19:59,367 INFO  [default]            source: Estimated
+2026-12-20 17:19:59,368 INFO  [default]   cumulative: 4026
+2026-12-20 17:19:59,368 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:19:59,368 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:19:59,368 INFO  [default]            source: Estimated
+2026-12-20 17:19:59,368 INFO  [default]   cumulative: 0
+2026-12-20 17:19:59,368 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:19:59,518 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:19:59,678 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:19:59,814 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+2026-12-20 17:20:28,921 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:20:29,073 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+2026-12-20 17:20:59,187 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:20:59,356 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:20:59,356 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:20:59,356 INFO  [default]            source: Estimated
+2026-12-20 17:20:59,357 INFO  [default]   cumulative: 90888
+2026-12-20 17:20:59,357 INFO  [default]    inst rate: 0
+2026-12-20 17:20:59,357 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:20:59,357 INFO  [default]            source: Estimated
+2026-12-20 17:20:59,357 INFO  [default]   cumulative: 4026
+2026-12-20 17:20:59,357 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:20:59,357 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:20:59,357 INFO  [default]            source: Estimated
+2026-12-20 17:20:59,357 INFO  [default]   cumulative: 0
+2026-12-20 17:20:59,358 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:20:59,507 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:20:59,651 INFO  [default] link ACK received: outside_communication
+2026-12-20 17:20:59,804 INFO  [default] app ack received
+2026-12-20 17:20:59,955 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:21:00,107 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+1797816072,c,0 (DISPATCHING)
+critical_peak
+2026-12-20 17:21:12,177 INFO  [default] link ACK received: critical_peak
+2026-12-20 17:21:12,329 INFO  [default] app ack received
+2026-12-20 17:21:29,518 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:21:29,654 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:21:58,761 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:21:58,930 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:21:58,930 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:21:58,930 INFO  [default]            source: Estimated
+2026-12-20 17:21:58,930 INFO  [default]   cumulative: 90888
+2026-12-20 17:21:58,931 INFO  [default]    inst rate: 0
+2026-12-20 17:21:58,931 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:21:58,931 INFO  [default]            source: Estimated
+2026-12-20 17:21:58,931 INFO  [default]   cumulative: 4026
+2026-12-20 17:21:58,931 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:21:58,931 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:21:58,931 INFO  [default]            source: Estimated
+2026-12-20 17:21:58,932 INFO  [default]   cumulative: 0
+2026-12-20 17:21:58,932 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:21:59,081 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:21:59,241 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:21:59,377 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:22:29,491 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:22:29,628 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:22:58,734 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:22:58,902 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:22:58,903 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:22:58,903 INFO  [default]            source: Estimated
+2026-12-20 17:22:58,903 INFO  [default]   cumulative: 90888
+2026-12-20 17:22:58,904 INFO  [default]    inst rate: 0
+2026-12-20 17:22:58,904 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:22:58,904 INFO  [default]            source: Estimated
+2026-12-20 17:22:58,904 INFO  [default]   cumulative: 4026
+2026-12-20 17:22:58,904 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:22:58,904 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:22:58,904 INFO  [default]            source: Estimated
+2026-12-20 17:22:58,904 INFO  [default]   cumulative: 375
+2026-12-20 17:22:58,905 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:22:59,054 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:22:59,198 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:22:59,351 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:23:29,465 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:23:29,601 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:23:58,708 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:23:58,876 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:23:58,877 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:23:58,877 INFO  [default]            source: Estimated
+2026-12-20 17:23:58,877 INFO  [default]   cumulative: 90888
+2026-12-20 17:23:58,877 INFO  [default]    inst rate: 0
+2026-12-20 17:23:58,877 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:23:58,877 INFO  [default]            source: Estimated
+2026-12-20 17:23:58,878 INFO  [default]   cumulative: 4026
+2026-12-20 17:23:58,878 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:23:58,878 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:23:58,878 INFO  [default]            source: Estimated
+2026-12-20 17:23:58,878 INFO  [default]   cumulative: 1200
+2026-12-20 17:23:58,878 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:23:59,028 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:23:59,188 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:23:59,324 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:24:29,438 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:24:29,575 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:24:58,681 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:24:58,850 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:24:58,851 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:24:58,851 INFO  [default]            source: Estimated
+2026-12-20 17:24:58,851 INFO  [default]   cumulative: 90888
+2026-12-20 17:24:58,851 INFO  [default]    inst rate: 0
+2026-12-20 17:24:58,851 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:24:58,851 INFO  [default]            source: Estimated
+2026-12-20 17:24:58,851 INFO  [default]   cumulative: 4026
+2026-12-20 17:24:58,851 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:24:58,852 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:24:58,852 INFO  [default]            source: Estimated
+2026-12-20 17:24:58,852 INFO  [default]   cumulative: 1275
+2026-12-20 17:24:58,852 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:24:59,001 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:24:59,161 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:24:59,298 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:25:00,361 INFO  [default] link ACK received: outside_communication
+2026-12-20 17:25:00,497 INFO  [default] app ack received
+1797816312,g,0 (DISPATCHING)
+grid_emergency
+2026-12-20 17:25:12,567 INFO  [default] link ACK received: grid_emergency
+2026-12-20 17:25:12,719 INFO  [default] app ack received
+2026-12-20 17:25:28,804 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:25:28,940 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:25:59,054 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:25:59,223 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:25:59,223 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:25:59,224 INFO  [default]            source: Estimated
+2026-12-20 17:25:59,224 INFO  [default]   cumulative: 90888
+2026-12-20 17:25:59,224 INFO  [default]    inst rate: 0
+2026-12-20 17:25:59,224 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:25:59,224 INFO  [default]            source: Estimated
+2026-12-20 17:25:59,224 INFO  [default]   cumulative: 4026
+2026-12-20 17:25:59,224 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:25:59,224 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:25:59,225 INFO  [default]            source: Estimated
+2026-12-20 17:25:59,225 INFO  [default]   cumulative: 1500
+2026-12-20 17:25:59,225 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:25:59,374 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:25:59,518 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:25:59,671 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:26:28,778 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:26:28,930 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:26:59,028 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:26:59,196 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:26:59,197 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:26:59,197 INFO  [default]            source: Estimated
+2026-12-20 17:26:59,197 INFO  [default]   cumulative: 90888
+2026-12-20 17:26:59,197 INFO  [default]    inst rate: 0
+2026-12-20 17:26:59,197 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:26:59,197 INFO  [default]            source: Estimated
+2026-12-20 17:26:59,198 INFO  [default]   cumulative: 4026
+2026-12-20 17:26:59,198 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:26:59,198 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:26:59,198 INFO  [default]            source: Estimated
+2026-12-20 17:26:59,198 INFO  [default]   cumulative: 1500
+2026-12-20 17:26:59,198 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:26:59,348 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:26:59,508 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:26:59,644 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:27:28,751 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:27:28,904 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:27:59,018 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:27:59,170 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:27:59,171 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:27:59,171 INFO  [default]            source: Estimated
+2026-12-20 17:27:59,171 INFO  [default]   cumulative: 90888
+2026-12-20 17:27:59,171 INFO  [default]    inst rate: 0
+2026-12-20 17:27:59,172 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:27:59,172 INFO  [default]            source: Estimated
+2026-12-20 17:27:59,172 INFO  [default]   cumulative: 4026
+2026-12-20 17:27:59,172 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:27:59,172 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:27:59,172 INFO  [default]            source: Estimated
+2026-12-20 17:27:59,172 INFO  [default]   cumulative: 1500
+2026-12-20 17:27:59,172 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:27:59,322 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:27:59,482 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:27:59,618 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:28:28,724 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:28:28,877 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:28:58,991 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:28:59,143 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:28:59,144 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:28:59,144 INFO  [default]            source: Estimated
+2026-12-20 17:28:59,144 INFO  [default]   cumulative: 90888
+2026-12-20 17:28:59,144 INFO  [default]    inst rate: 0
+2026-12-20 17:28:59,144 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:28:59,145 INFO  [default]            source: Estimated
+2026-12-20 17:28:59,145 INFO  [default]   cumulative: 4026
+2026-12-20 17:28:59,145 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:28:59,145 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:28:59,145 INFO  [default]            source: Estimated
+2026-12-20 17:28:59,145 INFO  [default]   cumulative: 1500
+2026-12-20 17:28:59,145 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:28:59,295 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:28:59,439 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:28:59,591 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:29:00,639 INFO  [default] link ACK received: outside_communication
+2026-12-20 17:29:00,791 INFO  [default] app ack received
+1797816552,l,0 (DISPATCHING)
+load_up
+2026-12-20 17:29:12,956 INFO  [default] link ACK received: load_up
+2026-12-20 17:29:13,109 INFO  [default] app ack received
+2026-12-20 17:29:29,290 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:29:29,442 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:29:59,541 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:29:59,709 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:29:59,710 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:29:59,710 INFO  [default]            source: Estimated
+2026-12-20 17:29:59,710 INFO  [default]   cumulative: 90888
+2026-12-20 17:29:59,710 INFO  [default]    inst rate: 0
+2026-12-20 17:29:59,710 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:29:59,710 INFO  [default]            source: Estimated
+2026-12-20 17:29:59,710 INFO  [default]   cumulative: 4026
+2026-12-20 17:29:59,711 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:29:59,711 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:29:59,711 INFO  [default]            source: Estimated
+2026-12-20 17:29:59,711 INFO  [default]   cumulative: 1500
+2026-12-20 17:29:59,711 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:29:59,860 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:30:00,020 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:30:00,157 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:30:29,263 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:30:29,415 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:30:59,514 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:30:59,682 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:30:59,683 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:30:59,683 INFO  [default]            source: Estimated
+2026-12-20 17:30:59,683 INFO  [default]   cumulative: 90888
+2026-12-20 17:30:59,684 INFO  [default]    inst rate: 0
+2026-12-20 17:30:59,684 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:30:59,684 INFO  [default]            source: Estimated
+2026-12-20 17:30:59,684 INFO  [default]   cumulative: 4026
+2026-12-20 17:30:59,684 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:30:59,684 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:30:59,684 INFO  [default]            source: Estimated
+2026-12-20 17:30:59,684 INFO  [default]   cumulative: 1500
+2026-12-20 17:30:59,685 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:30:59,834 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:30:59,994 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:31:00,130 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:31:29,237 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:31:29,373 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-20 17:31:59,471 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:31:59,639 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:31:59,640 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:31:59,640 INFO  [default]            source: Estimated
+2026-12-20 17:31:59,640 INFO  [default]   cumulative: 90888
+2026-12-20 17:31:59,641 INFO  [default]    inst rate: 0
+2026-12-20 17:31:59,641 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:31:59,641 INFO  [default]            source: Estimated
+2026-12-20 17:31:59,641 INFO  [default]   cumulative: 4026
+2026-12-20 17:31:59,641 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:31:59,641 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:31:59,641 INFO  [default]            source: Estimated
+2026-12-20 17:31:59,641 INFO  [default]   cumulative: 1500
+2026-12-20 17:31:59,642 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:31:59,791 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:31:59,935 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:32:00,087 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:32:29,194 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:32:29,347 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:32:59,445 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:32:59,613 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:32:59,614 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:32:59,614 INFO  [default]            source: Estimated
+2026-12-20 17:32:59,614 INFO  [default]   cumulative: 90901
+2026-12-20 17:32:59,614 INFO  [default]    inst rate: 800
+2026-12-20 17:32:59,615 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:32:59,615 INFO  [default]            source: Estimated
+2026-12-20 17:32:59,615 INFO  [default]   cumulative: 4026
+2026-12-20 17:32:59,615 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:32:59,615 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:32:59,615 INFO  [default]            source: Estimated
+2026-12-20 17:32:59,615 INFO  [default]   cumulative: 1500
+2026-12-20 17:32:59,615 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:32:59,765 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:32:59,925 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:33:00,061 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:33:01,108 INFO  [default] link ACK received: outside_communication
+2026-12-20 17:33:01,261 INFO  [default] app ack received
+2026-12-20 17:33:29,360 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:33:29,512 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:33:59,626 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:33:59,795 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:33:59,796 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:33:59,796 INFO  [default]            source: Estimated
+2026-12-20 17:33:59,796 INFO  [default]   cumulative: 90914
+2026-12-20 17:33:59,796 INFO  [default]    inst rate: 800
+2026-12-20 17:33:59,796 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:33:59,796 INFO  [default]            source: Estimated
+2026-12-20 17:33:59,796 INFO  [default]   cumulative: 4026
+2026-12-20 17:33:59,797 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:33:59,797 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:33:59,797 INFO  [default]            source: Estimated
+2026-12-20 17:33:59,797 INFO  [default]   cumulative: 1275
+2026-12-20 17:33:59,797 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:33:59,946 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:34:00,106 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:34:00,242 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:34:29,349 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:34:29,485 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:34:59,600 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:34:59,768 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:34:59,768 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:34:59,768 INFO  [default]            source: Estimated
+2026-12-20 17:34:59,769 INFO  [default]   cumulative: 90927
+2026-12-20 17:34:59,769 INFO  [default]    inst rate: 800
+2026-12-20 17:34:59,769 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:34:59,769 INFO  [default]            source: Estimated
+2026-12-20 17:34:59,769 INFO  [default]   cumulative: 4026
+2026-12-20 17:34:59,769 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:34:59,769 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:34:59,769 INFO  [default]            source: Estimated
+2026-12-20 17:34:59,770 INFO  [default]   cumulative: 1200
+2026-12-20 17:34:59,770 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:34:59,919 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:35:00,063 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:35:00,216 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:35:29,323 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:35:29,458 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:35:59,573 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:35:59,741 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:35:59,742 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:35:59,742 INFO  [default]            source: Estimated
+2026-12-20 17:35:59,742 INFO  [default]   cumulative: 90940
+2026-12-20 17:35:59,742 INFO  [default]    inst rate: 800
+2026-12-20 17:35:59,742 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:35:59,742 INFO  [default]            source: Estimated
+2026-12-20 17:35:59,742 INFO  [default]   cumulative: 4026
+2026-12-20 17:35:59,743 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:35:59,743 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:35:59,743 INFO  [default]            source: Estimated
+2026-12-20 17:35:59,743 INFO  [default]   cumulative: 1200
+2026-12-20 17:35:59,743 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:35:59,893 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:36:00,053 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:36:00,189 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:36:29,296 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:36:29,448 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:36:59,563 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:36:59,731 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:36:59,732 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:36:59,732 INFO  [default]            source: Estimated
+2026-12-20 17:36:59,732 INFO  [default]   cumulative: 90953
+2026-12-20 17:36:59,732 INFO  [default]    inst rate: 800
+2026-12-20 17:36:59,732 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:36:59,732 INFO  [default]            source: Estimated
+2026-12-20 17:36:59,733 INFO  [default]   cumulative: 4026
+2026-12-20 17:36:59,733 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:36:59,733 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:36:59,733 INFO  [default]            source: Estimated
+2026-12-20 17:36:59,733 INFO  [default]   cumulative: 1125
+2026-12-20 17:36:59,733 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:36:59,883 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:37:00,026 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:37:00,179 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:37:01,226 INFO  [default] link ACK received: outside_communication
+2026-12-20 17:37:01,379 INFO  [default] app ack received
+2026-12-20 17:37:29,493 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:37:29,630 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:37:58,736 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:37:58,905 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:37:58,905 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:37:58,906 INFO  [default]            source: Estimated
+2026-12-20 17:37:58,906 INFO  [default]   cumulative: 90966
+2026-12-20 17:37:58,906 INFO  [default]    inst rate: 800
+2026-12-20 17:37:58,906 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:37:58,906 INFO  [default]            source: Estimated
+2026-12-20 17:37:58,906 INFO  [default]   cumulative: 4026
+2026-12-20 17:37:58,906 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:37:58,906 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:37:58,906 INFO  [default]            source: Estimated
+2026-12-20 17:37:58,907 INFO  [default]   cumulative: 975
+2026-12-20 17:37:58,907 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:37:59,056 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:37:59,200 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:37:59,352 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:38:29,466 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:38:29,603 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:38:58,709 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:38:58,878 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:38:58,878 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:38:58,878 INFO  [default]            source: Estimated
+2026-12-20 17:38:58,879 INFO  [default]   cumulative: 90979
+2026-12-20 17:38:58,879 INFO  [default]    inst rate: 800
+2026-12-20 17:38:58,879 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:38:58,879 INFO  [default]            source: Estimated
+2026-12-20 17:38:58,879 INFO  [default]   cumulative: 4026
+2026-12-20 17:38:58,879 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:38:58,879 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:38:58,880 INFO  [default]            source: Estimated
+2026-12-20 17:38:58,880 INFO  [default]   cumulative: 975
+2026-12-20 17:38:58,880 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:38:59,029 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:38:59,189 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:38:59,326 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:39:29,440 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:39:29,576 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:39:58,683 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:39:58,852 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:39:58,852 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:39:58,852 INFO  [default]            source: Estimated
+2026-12-20 17:39:58,853 INFO  [default]   cumulative: 90992
+2026-12-20 17:39:58,853 INFO  [default]    inst rate: 800
+2026-12-20 17:39:58,853 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:39:58,853 INFO  [default]            source: Estimated
+2026-12-20 17:39:58,853 INFO  [default]   cumulative: 4026
+2026-12-20 17:39:58,853 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:39:58,853 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:39:58,853 INFO  [default]            source: Estimated
+2026-12-20 17:39:58,853 INFO  [default]   cumulative: 975
+2026-12-20 17:39:58,854 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:39:59,003 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:39:59,163 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:39:59,300 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:40:29,414 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:40:29,550 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:40:58,656 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:40:58,824 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:40:58,825 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:40:58,825 INFO  [default]            source: Estimated
+2026-12-20 17:40:58,825 INFO  [default]   cumulative: 91005
+2026-12-20 17:40:58,825 INFO  [default]    inst rate: 800
+2026-12-20 17:40:58,826 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:40:58,826 INFO  [default]            source: Estimated
+2026-12-20 17:40:58,826 INFO  [default]   cumulative: 4026
+2026-12-20 17:40:58,826 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:40:58,826 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:40:58,826 INFO  [default]            source: Estimated
+2026-12-20 17:40:58,826 INFO  [default]   cumulative: 900
+2026-12-20 17:40:58,826 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:40:58,976 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:40:59,136 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:40:59,272 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:41:01,328 INFO  [default] link ACK received: outside_communication
+2026-12-20 17:41:01,464 INFO  [default] app ack received
+2026-12-20 17:41:29,579 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:41:29,715 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:41:58,822 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:41:58,990 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:41:58,991 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:41:58,991 INFO  [default]            source: Estimated
+2026-12-20 17:41:58,991 INFO  [default]   cumulative: 91018
+2026-12-20 17:41:58,991 INFO  [default]    inst rate: 800
+2026-12-20 17:41:58,991 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:41:58,991 INFO  [default]            source: Estimated
+2026-12-20 17:41:58,991 INFO  [default]   cumulative: 4026
+2026-12-20 17:41:58,992 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:41:58,992 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:41:58,992 INFO  [default]            source: Estimated
+2026-12-20 17:41:58,992 INFO  [default]   cumulative: 900
+2026-12-20 17:41:58,992 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:41:59,142 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:41:59,302 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:41:59,438 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:42:29,552 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:42:29,689 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+2026-12-20 17:42:58,795 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:42:58,964 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:42:58,964 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:42:58,965 INFO  [default]            source: Estimated
+2026-12-20 17:42:58,965 INFO  [default]   cumulative: 91031
+2026-12-20 17:42:58,965 INFO  [default]    inst rate: 800
+2026-12-20 17:42:58,965 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:42:58,965 INFO  [default]            source: Estimated
+2026-12-20 17:42:58,965 INFO  [default]   cumulative: 4026
+2026-12-20 17:42:58,965 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:42:58,965 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:42:58,965 INFO  [default]            source: Estimated
+2026-12-20 17:42:58,966 INFO  [default]   cumulative: 825
+2026-12-20 17:42:58,966 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:42:59,115 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:42:59,275 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:42:59,412 INFO  [default] operational state received: 3
+
+Press Enter for a list of commands
+1797817392,e,0 (DISPATCHING)
+run_normal
+2026-12-20 17:43:12,489 INFO  [default] link ACK received: run_normal
+2026-12-20 17:43:12,641 INFO  [default] app ack received
+2026-12-20 17:43:28,726 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:43:28,862 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:43:58,976 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:43:59,145 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:43:59,145 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:43:59,145 INFO  [default]            source: Estimated
+2026-12-20 17:43:59,146 INFO  [default]   cumulative: 91044
+2026-12-20 17:43:59,146 INFO  [default]    inst rate: 800
+2026-12-20 17:43:59,146 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:43:59,146 INFO  [default]            source: Estimated
+2026-12-20 17:43:59,146 INFO  [default]   cumulative: 4026
+2026-12-20 17:43:59,146 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:43:59,146 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:43:59,146 INFO  [default]            source: Estimated
+2026-12-20 17:43:59,147 INFO  [default]   cumulative: 825
+2026-12-20 17:43:59,147 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:43:59,296 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:43:59,440 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:43:59,593 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:44:28,699 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:44:28,851 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:44:58,966 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:44:59,118 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:44:59,119 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:44:59,119 INFO  [default]            source: Estimated
+2026-12-20 17:44:59,119 INFO  [default]   cumulative: 91057
+2026-12-20 17:44:59,119 INFO  [default]    inst rate: 800
+2026-12-20 17:44:59,119 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:44:59,119 INFO  [default]            source: Estimated
+2026-12-20 17:44:59,120 INFO  [default]   cumulative: 4026
+2026-12-20 17:44:59,120 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:44:59,120 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:44:59,120 INFO  [default]            source: Estimated
+2026-12-20 17:44:59,120 INFO  [default]   cumulative: 825
+2026-12-20 17:44:59,120 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:44:59,270 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:44:59,430 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:44:59,566 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:45:01,621 INFO  [default] link ACK received: outside_communication
+2026-12-20 17:45:01,758 INFO  [default] app ack received
+2026-12-20 17:45:28,865 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:45:29,001 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:45:59,115 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:45:59,267 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:45:59,268 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:45:59,268 INFO  [default]            source: Estimated
+2026-12-20 17:45:59,268 INFO  [default]   cumulative: 91070
+2026-12-20 17:45:59,269 INFO  [default]    inst rate: 800
+2026-12-20 17:45:59,269 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:45:59,269 INFO  [default]            source: Estimated
+2026-12-20 17:45:59,269 INFO  [default]   cumulative: 4026
+2026-12-20 17:45:59,269 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:45:59,269 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:45:59,269 INFO  [default]            source: Estimated
+2026-12-20 17:45:59,269 INFO  [default]   cumulative: 825
+2026-12-20 17:45:59,270 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:45:59,419 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:45:59,579 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:45:59,715 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:46:28,822 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:46:28,974 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:46:59,089 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:46:59,257 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:46:59,258 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:46:59,258 INFO  [default]            source: Estimated
+2026-12-20 17:46:59,258 INFO  [default]   cumulative: 91083
+2026-12-20 17:46:59,258 INFO  [default]    inst rate: 800
+2026-12-20 17:46:59,258 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:46:59,258 INFO  [default]            source: Estimated
+2026-12-20 17:46:59,258 INFO  [default]   cumulative: 4026
+2026-12-20 17:46:59,258 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:46:59,259 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:46:59,259 INFO  [default]            source: Estimated
+2026-12-20 17:46:59,259 INFO  [default]   cumulative: 825
+2026-12-20 17:46:59,259 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:46:59,409 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:46:59,553 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:46:59,705 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:47:28,811 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:47:28,948 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:47:59,062 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:47:59,214 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:47:59,215 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:47:59,215 INFO  [default]            source: Estimated
+2026-12-20 17:47:59,215 INFO  [default]   cumulative: 91096
+2026-12-20 17:47:59,216 INFO  [default]    inst rate: 800
+2026-12-20 17:47:59,216 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:47:59,216 INFO  [default]            source: Estimated
+2026-12-20 17:47:59,216 INFO  [default]   cumulative: 4026
+2026-12-20 17:47:59,216 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:47:59,216 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:47:59,216 INFO  [default]            source: Estimated
+2026-12-20 17:47:59,216 INFO  [default]   cumulative: 825
+2026-12-20 17:47:59,217 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:47:59,366 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:47:59,510 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:47:59,662 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:48:28,769 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:48:28,905 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:48:59,020 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:48:59,173 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:48:59,173 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:48:59,174 INFO  [default]            source: Estimated
+2026-12-20 17:48:59,174 INFO  [default]   cumulative: 91109
+2026-12-20 17:48:59,174 INFO  [default]    inst rate: 800
+2026-12-20 17:48:59,174 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:48:59,174 INFO  [default]            source: Estimated
+2026-12-20 17:48:59,174 INFO  [default]   cumulative: 4026
+2026-12-20 17:48:59,174 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:48:59,174 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:48:59,175 INFO  [default]            source: Estimated
+2026-12-20 17:48:59,175 INFO  [default]   cumulative: 750
+2026-12-20 17:48:59,175 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:48:59,324 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:48:59,484 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:48:59,620 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:49:01,675 INFO  [default] link ACK received: outside_communication
+2026-12-20 17:49:01,828 INFO  [default] app ack received
+2026-12-20 17:49:28,934 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:49:29,071 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:49:59,169 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:49:59,337 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:49:59,338 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:49:59,338 INFO  [default]            source: Estimated
+2026-12-20 17:49:59,338 INFO  [default]   cumulative: 91122
+2026-12-20 17:49:59,338 INFO  [default]    inst rate: 800
+2026-12-20 17:49:59,338 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:49:59,339 INFO  [default]            source: Estimated
+2026-12-20 17:49:59,339 INFO  [default]   cumulative: 4026
+2026-12-20 17:49:59,339 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:49:59,339 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:49:59,339 INFO  [default]            source: Estimated
+2026-12-20 17:49:59,339 INFO  [default]   cumulative: 750
+2026-12-20 17:49:59,339 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:49:59,489 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:49:59,649 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:49:59,785 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:50:28,892 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:50:29,028 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:50:59,143 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:50:59,295 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:50:59,296 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:50:59,296 INFO  [default]            source: Estimated
+2026-12-20 17:50:59,296 INFO  [default]   cumulative: 91135
+2026-12-20 17:50:59,296 INFO  [default]    inst rate: 800
+2026-12-20 17:50:59,296 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:50:59,296 INFO  [default]            source: Estimated
+2026-12-20 17:50:59,297 INFO  [default]   cumulative: 4026
+2026-12-20 17:50:59,297 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:50:59,297 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:50:59,297 INFO  [default]            source: Estimated
+2026-12-20 17:50:59,297 INFO  [default]   cumulative: 750
+2026-12-20 17:50:59,297 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:50:59,447 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:50:59,607 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:50:59,743 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:51:28,849 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:51:29,002 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:51:59,100 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:51:59,269 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:51:59,269 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:51:59,269 INFO  [default]            source: Estimated
+2026-12-20 17:51:59,269 INFO  [default]   cumulative: 91148
+2026-12-20 17:51:59,270 INFO  [default]    inst rate: 800
+2026-12-20 17:51:59,270 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:51:59,270 INFO  [default]            source: Estimated
+2026-12-20 17:51:59,270 INFO  [default]   cumulative: 4026
+2026-12-20 17:51:59,270 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:51:59,270 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:51:59,270 INFO  [default]            source: Estimated
+2026-12-20 17:51:59,270 INFO  [default]   cumulative: 750
+2026-12-20 17:51:59,270 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:51:59,420 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:51:59,564 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:51:59,716 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:52:28,823 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:52:28,975 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:52:59,073 INFO  [default] link ACK received: get_commodity
+2026-12-20 17:52:59,241 INFO  [default] commodity response received. response code: 0 - success; count: 3
+2026-12-20 17:52:59,242 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-20 17:52:59,242 INFO  [default]            source: Estimated
+2026-12-20 17:52:59,242 INFO  [default]   cumulative: 91161
+2026-12-20 17:52:59,243 INFO  [default]    inst rate: 800
+2026-12-20 17:52:59,243 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-20 17:52:59,243 INFO  [default]            source: Estimated
+2026-12-20 17:52:59,243 INFO  [default]   cumulative: 4026
+2026-12-20 17:52:59,243 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:52:59,243 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-20 17:52:59,243 INFO  [default]            source: Estimated
+2026-12-20 17:52:59,243 INFO  [default]   cumulative: 750
+2026-12-20 17:52:59,244 INFO  [default]    inst rate: not used for this commodity code
+2026-12-20 17:52:59,393 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-20 17:52:59,537 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:52:59,689 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands
+2026-12-20 17:53:01,745 INFO  [default] link ACK received: outside_communication
+2026-12-20 17:53:01,897 INFO  [default] app ack received
+Returning state to normal...
+2026-12-20 17:53:12,975 INFO  [default] link ACK received: run_normal
+2026-12-20 17:53:13,111 INFO  [default] app ack received
+Reporting outside communication disconnected...
+2026-12-20 17:53:13,263 INFO  [default] link ACK received: outside_communication
+2026-12-20 17:53:13,399 INFO  [default] app ack received
+Loading...
+Querying operational state after normal command...
+2026-12-20 17:53:15,454 INFO  [default] link ACK received: query_operational_state
+2026-12-20 17:53:15,591 INFO  [default] operational state received: 1
+
+Press Enter for a list of commands

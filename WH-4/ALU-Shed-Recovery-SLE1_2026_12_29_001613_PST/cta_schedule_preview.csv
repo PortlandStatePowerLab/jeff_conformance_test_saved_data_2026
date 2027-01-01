@@ -1,0 +1,5 @@
+event_id,scheduled_pacific,offset_seconds,action,command_code,duration_byte,requested_duration_seconds,represented_duration_seconds,advanced_duration_minutes,advanced_value,advanced_units,advanced_efficiency,expected_operational_states,generated,prerequisite_for
+advanced_load_up_1,2026-12-29T00:16:29-08:00,0,advanced_load_up,a,,,,65535,100,2,1,3|6,false,
+shed_1,2026-12-29T02:46:29-08:00,9000,shed,s,0,,,,,,,2|4,false,
+advanced_load_up_2,2026-12-29T05:56:29-08:00,20400,advanced_load_up,a,,,,65535,100,2,9,3|6,false,
+run_normal_1,2026-12-29T06:56:29-08:00,24000,run_normal,e,0,,,,,,,0|1,false,

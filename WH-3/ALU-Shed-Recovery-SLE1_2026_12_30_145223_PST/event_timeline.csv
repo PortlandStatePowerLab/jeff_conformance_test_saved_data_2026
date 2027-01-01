@@ -1,0 +1,29 @@
+phase,timestamp_pacific,time_after_command,time_after_previous,milestone,observation,source
+ALU 1,2026-12-30 14:52:40.019000,0:00,0:00,Command accepted,Accepted,CTA
+ALU 1,2026-12-30 14:52:55.824000,0:16,0:16,Expected operational state first observed,State 3: Running Heightened (expected 3 or 6),CTA state poll
+ALU 1,2026-12-30 15:44:36.162000,51:56,51:40,Compressor stopped; fan remains on,"0.21 A, 23 W (inferred)",Power monitor
+ALU 1,2026-12-30 15:45:52.579000,53:13,1:16,Fan/load stopped,"0.00 A, 2 W (inferred)",Power monitor
+ALU 1,2026-12-30 15:45:56.038000,53:16,0:03,Operational state changed,State 6: Idle Heightened (expected),CTA state poll
+ALU 1,2026-12-30 16:02:25,1:09:45,16:29,EnergyTake first changed,0 to 60 Wh,Commodity poll
+Shed,2026-12-30 17:22:39.395000,0:00,1:20:14,Command accepted,Accepted,CTA
+Shed,2026-12-30 17:22:55.824000,0:16,0:16,Expected operational state first observed,State 4: Idle Curtailed (expected 2 or 4),CTA state poll
+Shed,2026-12-30 17:52:39.029000,30:00,29:43,water_draw_1 started,Target 15.00 gal,Water draw
+Shed,2026-12-30 17:56:26,33:47,3:47,EnergyTake first changed,90 to 120 Wh,Commodity poll
+Shed,2026-12-30 17:57:26.959000,34:48,1:01,water_draw_1 completed,Measured 15.02 gal,Water draw
+Shed,2026-12-30 18:22:39.030000,1:00:00,25:12,water_draw_2 started,Target 2.00 gal,Water draw
+Shed,2026-12-30 18:23:19.577000,1:00:40,0:41,water_draw_2 completed,Measured 2.01 gal,Water draw
+Shed,2026-12-30 19:32:39.172000,2:10:00,1:09:20,water_draw_3 started,Target 9.00 gal,Water draw
+Shed,2026-12-30 19:35:32.444000,2:12:53,2:53,water_draw_3 completed,Measured 9.01 gal,Water draw
+Shed,2026-12-30 19:38:27.239000,2:15:48,2:55,Operational state changed,State 2: Running Curtailed (expected),CTA state poll
+Shed,2026-12-30 19:38:35.346000,2:15:56,0:08,Fan started,"0.29 A, 32 W (inferred)",Power monitor
+Shed,2026-12-30 19:39:09.526000,2:16:30,0:34,Compressor started,"1.34 A, 139 W (inferred)",Power monitor
+Shed,2026-12-30 19:42:09.522000,2:19:30,3:00,Compressor stopped; fan remains on,"0.27 A, 28 W (inferred)",Power monitor
+Shed,2026-12-30 19:43:24.959000,2:20:46,1:15,Fan/load stopped,"0.00 A, 2 W (inferred)",Power monitor
+Shed,2026-12-30 19:43:27.043000,2:20:48,0:02,Operational state changed,State 4: Idle Curtailed (expected),CTA state poll
+ALU 2,2026-12-30 20:32:39.601000,0:00,49:13,Command rejected,Rejected: bad_value,CTA
+Normal,2026-12-30 21:32:39.581000,0:00,1:00:00,Command accepted,Accepted,CTA
+Normal,2026-12-30 21:32:56.009000,0:16,0:16,Expected operational state first observed,State 0: Idle Normal (expected 0 or 1),CTA state poll
+Normal,2026-12-30 21:33:08.291000,0:29,0:12,Fan started,"0.29 A, 32 W (inferred)",Power monitor
+Normal,2026-12-30 21:33:27.076000,0:47,0:19,Operational state changed,State 1: Running Normal (expected),CTA state poll
+Normal,2026-12-30 21:33:42.488000,1:03,0:15,Compressor started,"1.73 A, 227 W (inferred)",Power monitor
+Normal,2026-12-30 21:35:25,2:45,1:43,EnergyTake first changed,1596 to 1566 Wh,Commodity poll

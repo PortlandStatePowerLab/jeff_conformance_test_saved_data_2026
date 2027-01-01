@@ -1,0 +1,73 @@
+2026-12-10 18:42:05,066 INFO  [default] link ACK received: device_information
+2026-12-10 18:42:05,218 INFO  [default] message type supported received: 2
+2026-12-10 18:42:05,218 INFO  [default] device info response received. response code: 0 - success
+2026-12-10 18:42:05,218 INFO  [default]   CTA-2045 version: B
+2026-12-10 18:42:05,218 INFO  [default]   device type: 3 - Water Heater - Heat Pump
+2026-12-10 18:42:05,421 INFO  [default] link ACK received: get_setpoints
+2026-12-10 18:42:05,549 INFO  [default] message type supported received: 2
+2026-12-10 18:42:05,549 INFO  [default] get_setpoints: success device_type=3;units=1;setpoint1_raw=5160
+2026-12-10 18:42:05,590 INFO  [default] starting commodity service...
+2026-12-10 18:42:05,590 INFO  [default] schedule processing is enabled
+1796956925,o,0 (PASSED!)
+outside communication found
+2026-12-10 18:42:05,752 INFO  [default] link ACK received: outside_communication
+2026-12-10 18:42:05,876 INFO  [default] app ack received
+2026-12-10 18:42:06,081 INFO  [default] link ACK received: get_commodity
+2026-12-10 18:42:06,249 INFO  [default] message type supported received: 2
+2026-12-10 18:42:06,249 INFO  [default] commodity response received. response code: 0 - success; count: 6
+2026-12-10 18:42:06,249 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-10 18:42:06,249 INFO  [default]            source: Estimated
+2026-12-10 18:42:06,250 INFO  [default]   cumulative: 190000
+2026-12-10 18:42:06,250 INFO  [default]    inst rate: 0
+2026-12-10 18:42:06,250 INFO  [default] commodity code 8 - Rated max consumption level electricity (W) is not recorded in the commodity CSV
+2026-12-10 18:42:06,250 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-10 18:42:06,250 INFO  [default]            source: Estimated
+2026-12-10 18:42:06,250 INFO  [default]   cumulative: 9190
+2026-12-10 18:42:06,250 INFO  [default]    inst rate: not used for this commodity code
+2026-12-10 18:42:06,250 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-10 18:42:06,250 INFO  [default]            source: Estimated
+2026-12-10 18:42:06,250 INFO  [default]   cumulative: 1016
+2026-12-10 18:42:06,250 INFO  [default]    inst rate: not used for this commodity code
+2026-12-10 18:42:06,250 INFO  [default] commodity code: 10 - Advanced load up total energy storage/take capacity (W-hr)
+2026-12-10 18:42:06,250 INFO  [default]            source: Estimated
+2026-12-10 18:42:06,250 INFO  [default]   cumulative: 12371
+2026-12-10 18:42:06,250 INFO  [default]    inst rate: not used for this commodity code
+2026-12-10 18:42:06,250 INFO  [default] commodity code: 11 - Advanced load up present energy storage/take capacity (W-hr)
+2026-12-10 18:42:06,250 INFO  [default]            source: Estimated
+2026-12-10 18:42:06,250 INFO  [default]   cumulative: 4197
+2026-12-10 18:42:06,250 INFO  [default]    inst rate: not used for this commodity code
+2026-12-10 18:42:06,454 INFO  [default] link ACK received: get_present_temperature
+2026-12-10 18:42:06,580 INFO  [default] message type supported received: 2
+2026-12-10 18:42:06,580 INFO  [default] get_present_temperature: success device_type=3;units=1;present_temperature_raw=4700;temperature_source=average_tank
+2026-12-10 18:42:06,784 INFO  [default] link ACK received: query_operational_state
+2026-12-10 18:42:06,907 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+a- Advanced Loadup
+c- Critical Peak Event
+e- End shed/Normal
+g- Grid Emergency
+l- Loadup
+o- Outside Communication
+s- Shed
+f- Get temperature offset
+t- Get present temperature
+j- Get temperature setpoints
+w- Set temperature setpoints
+u- Customer Override
+v- Enable advanced load up capability
+x- Disable advanced load up capability
+z- Quit and return operation to normal
+q- Quit
+enter choice: Returning state to normal...
+2026-12-10 18:42:10,715 INFO  [default] link ACK received: run_normal
+2026-12-10 18:42:10,839 INFO  [default] app ack received
+Reporting outside communication disconnected...
+2026-12-10 18:42:11,042 INFO  [default] link ACK received: outside_communication
+2026-12-10 18:42:11,165 INFO  [default] app ack received
+Loading...
+Querying operational state after normal command...
+2026-12-10 18:42:13,273 INFO  [default] link ACK received: query_operational_state
+2026-12-10 18:42:13,396 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands

@@ -1,0 +1,85 @@
+POWER_MONITOR_READY {"output_csv": "/home/pi/conformance_testing_team/saved_data/conformance_runs/WH-4/test_new_cta_updates_2026_12_20_170611_PST/power.csv", "timestamp_pacific": "2026-12-20T17:06:11.597-08:00"}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:06:11.599-08:00", "status": "ok", "reasons": ["initial_sample"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:06:41.777-08:00", "status": "ok", "reasons": ["current_change", "heater_on"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:06:46.807-08:00", "status": "ok", "reasons": ["heater_off"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:06:47.814-08:00", "status": "ok", "reasons": ["heater_on"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:06:49.827-08:00", "status": "ok", "reasons": ["heater_off"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:06:51.839-08:00", "status": "ok", "reasons": ["heater_on"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:06:53.851-08:00", "status": "ok", "reasons": ["heater_off"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:06:55.864-08:00", "status": "ok", "reasons": ["heater_on"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:06:56.870-08:00", "status": "ok", "reasons": ["heater_off"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:06:57.876-08:00", "status": "ok", "reasons": ["heater_on"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:06:58.882-08:00", "status": "ok", "reasons": ["heater_off"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:07:43.109-08:00", "status": "ok", "reasons": ["heater_on"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:07:44.115-08:00", "status": "ok", "reasons": ["heater_off"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:07:45.122-08:00", "status": "ok", "reasons": ["heater_on"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:07:46.129-08:00", "status": "ok", "reasons": ["heater_off"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:08:08.253-08:00", "status": "ok", "reasons": ["current_change", "power_change", "heater_on"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:08:09.256-08:00", "status": "ok", "reasons": ["current_change"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:08:12.267-08:00", "status": "ok", "reasons": ["current_change"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:08:13.274-08:00", "status": "ok", "reasons": ["current_change", "power_change"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:08:14.280-08:00", "status": "ok", "reasons": ["current_change"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:08:22.329-08:00", "status": "ok", "reasons": ["current_change"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:08:30.377-08:00", "status": "ok", "reasons": ["current_change"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:08:39.431-08:00", "status": "ok", "reasons": ["current_change"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:09:39.769-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:10:30.034-08:00", "status": "ok", "reasons": ["current_change", "power_change", "heater_off"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:11:30.366-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:12:30.675-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:13:30.991-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:14:31.302-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:15:31.636-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:16:31.973-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:17:32.306-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:18:32.625-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:19:32.961-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:20:33.301-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:21:33.635-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:22:33.980-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:23:34.315-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:24:34.650-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:25:34.985-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:26:35.318-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:26:42.360-08:00", "status": "ok", "reasons": ["current_change", "heater_on"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:26:44.373-08:00", "status": "ok", "reasons": ["current_change", "heater_off"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:26:45.379-08:00", "status": "ok", "reasons": ["heater_on"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:26:47.392-08:00", "status": "ok", "reasons": ["heater_off"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:26:49.404-08:00", "status": "ok", "reasons": ["heater_on"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:26:50.411-08:00", "status": "ok", "reasons": ["heater_off"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:26:51.418-08:00", "status": "ok", "reasons": ["heater_on"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:26:52.424-08:00", "status": "ok", "reasons": ["heater_off"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:26:53.431-08:00", "status": "ok", "reasons": ["heater_on"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:26:54.437-08:00", "status": "ok", "reasons": ["heater_off"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:26:57.456-08:00", "status": "ok", "reasons": ["heater_on"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:26:58.463-08:00", "status": "ok", "reasons": ["current_change", "heater_off"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:27:41.698-08:00", "status": "ok", "reasons": ["current_change", "heater_on"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:27:42.705-08:00", "status": "ok", "reasons": ["heater_off"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:28:06.842-08:00", "status": "ok", "reasons": ["current_change", "power_change", "heater_on"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:28:07.844-08:00", "status": "ok", "reasons": ["current_change", "power_change"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:28:08.847-08:00", "status": "ok", "reasons": ["current_change"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:28:09.850-08:00", "status": "ok", "reasons": ["current_change"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:28:21.918-08:00", "status": "ok", "reasons": ["current_change"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:28:29.965-08:00", "status": "ok", "reasons": ["current_change"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:29:30.300-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:30:30.637-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:31:30.972-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:32:31.307-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:33:31.644-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:34:31.980-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:35:32.317-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:36:32.649-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:37:32.967-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:38:33.284-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:39:33.619-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:40:33.953-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:41:34.287-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:42:34.622-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:43:34.954-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:44:35.287-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:45:35.621-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:46:35.956-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:47:36.289-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:48:36.624-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:49:36.960-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-20T17:50:37.296-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_STOPPED {"output_csv": "/home/pi/conformance_testing_team/saved_data/conformance_runs/WH-4/test_new_cta_updates_2026_12_20_170611_PST/power.csv", "timestamp_pacific": "2026-12-20T17:50:58.006-08:00"}
