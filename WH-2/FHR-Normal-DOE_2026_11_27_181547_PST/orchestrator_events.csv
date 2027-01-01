@@ -1,0 +1,42 @@
+timestamp_pacific,test_elapsed_seconds,event_id,event,status,details
+2026-11-27T18:15:48.235-08:00,0.000,,run_created,ok,"{""run_directory"":""/home/pi/conformance_testing_team_fhr/saved_data/conformance_runs/WH-2/FHR-Normal-DOE_2026_11_27_181547_PST"",""water_output_enabled"":true,""automatic_outside_communication"":true,""outside_communication_heartbeat_enabled"":true}"
+2026-11-27T18:15:48.439-08:00,0.204,,power_monitor,ready,"{""pid"":13466}"
+2026-11-27T18:15:49.528-08:00,1.293,,cta_controller,started,"{""pid"":13467}"
+2026-11-27T18:15:49.528-08:00,-14.471,,test_start_scheduled,pending,"{""test_start_pacific"":""2026-11-27T18:16:04.000-08:00""}"
+2026-11-27T18:16:04.171-08:00,0.172,,test_started,ok,{}
+2026-11-27T18:16:04.172-08:00,0.173,water_draw_1,cut_in_armed,waiting_for_cta,"{""cta_event_id"":""run_normal_1"",""cta_action"":""run_normal"",""cut_in_state"":1,""cut_out_state"":0}"
+2026-11-27T18:16:05.180-08:00,1.181,water_draw_1,cut_in_waiting_for_initial_cut_out,waiting,{}
+2026-11-27T18:16:19.433-08:00,15.434,water_draw_1,cut_in_initial_cut_out,water_draw_started,"{""operational_state"":0,""pid"":13485,""max_draw_minutes"":30.0}"
+2026-11-27T18:16:19.434-08:00,15.435,water_draw_1,water_draw_started,started,"{""pid"":13485,""draw_type"":""cut-in"",""max_draw_minutes"":30.0}"
+2026-11-27T18:21:19.474-08:00,315.474,water_draw_1,water_draw_completed,ok,"{""return_code"":5,""reason"":""cut_in_observed""}"
+2026-11-27T18:21:19.474-08:00,315.475,water_draw_1,cut_in_observed,water_stopped,"{""operational_state"":1,""recovery_timeout_seconds"":43200,""recovery_deadline_at"":""2026-11-28T06:21:19.474340-08:00""}"
+2026-11-27T20:04:19.968-08:00,6495.968,water_draw_1,cut_out_observed,completed,"{""operational_state"":0}"
+2026-11-27T20:04:19.968-08:00,6495.968,water_draw_2,fhr_first_draw_scheduled,waiting,"{""delay_seconds"":300,""after_cut_out_of"":""water_draw_1""}"
+2026-11-27T20:09:20.095-08:00,6796.095,water_draw_2,draw_release,released,"{""trigger"":""cut_out_plus_5_min"",""delay_seconds"":300}"
+2026-11-27T20:09:20.098-08:00,6796.099,water_draw_2,water_draw_started,started,"{""pid"":14671,""draw_type"":""fhr temp drop"",""target_volume_gal"":null,""temp_drop_f"":15.0}"
+2026-11-27T20:24:27.625-08:00,7703.625,water_draw_2,water_draw_completed,ok,"{""return_code"":0}"
+2026-11-27T20:24:27.627-08:00,7703.628,water_draw_3,fhr_release,waiting,"{""after_draw"":""water_draw_2"",""phase"":""heating"",""element_on_watts"":3000.0,""element_off_watts"":1500.0,""cut_out_debounce_seconds"":5.0,""power_freshness_seconds"":150.0}"
+2026-11-27T20:24:27.627-08:00,7703.628,water_draw_3,element_on,observed,"{""real_power_watts"":5397.438}"
+2026-11-27T20:33:35.178-08:00,8251.178,water_draw_3,element_cut_out,observed,"{""power_before_watts"":5431.518,""power_after_watts"":377.011}"
+2026-11-27T20:33:35.180-08:00,8251.181,water_draw_3,draw_release,released,"{""trigger"":""element_cut_out"",""power_before_watts"":5431.518,""power_after_watts"":377.011,""temperature_condition"":""assumed_not_measured""}"
+2026-11-27T20:33:35.189-08:00,8251.189,water_draw_3,water_draw_started,started,"{""pid"":14707,""draw_type"":""fhr temp drop"",""target_volume_gal"":null,""temp_drop_f"":15.0}"
+2026-11-27T20:38:53.998-08:00,8569.998,water_draw_3,water_draw_completed,ok,"{""return_code"":0}"
+2026-11-27T20:38:53.999-08:00,8569.999,water_draw_4,fhr_release,waiting,"{""after_draw"":""water_draw_3"",""phase"":""heating"",""element_on_watts"":3000.0,""element_off_watts"":1500.0,""cut_out_debounce_seconds"":5.0,""power_freshness_seconds"":150.0}"
+2026-11-27T20:38:53.999-08:00,8570.000,water_draw_4,element_on,observed,"{""real_power_watts"":5386.787}"
+2026-11-27T20:50:02.177-08:00,9238.178,water_draw_4,element_cut_out,observed,"{""power_before_watts"":5403.828,""power_after_watts"":374.881}"
+2026-11-27T20:50:02.179-08:00,9238.180,water_draw_4,draw_release,released,"{""trigger"":""element_cut_out"",""power_before_watts"":5403.828,""power_after_watts"":374.881,""temperature_condition"":""assumed_not_measured""}"
+2026-11-27T20:50:02.188-08:00,9238.189,water_draw_4,water_draw_started,started,"{""pid"":14738,""draw_type"":""fhr temp drop"",""target_volume_gal"":null,""temp_drop_f"":15.0}"
+2026-11-27T20:55:23.427-08:00,9559.427,water_draw_4,water_draw_completed,ok,"{""return_code"":0}"
+2026-11-27T20:55:23.428-08:00,9559.429,water_draw_5,fhr_release,waiting,"{""after_draw"":""water_draw_4"",""phase"":""heating"",""element_on_watts"":3000.0,""element_off_watts"":1500.0,""cut_out_debounce_seconds"":5.0,""power_freshness_seconds"":150.0}"
+2026-11-27T20:55:23.428-08:00,9559.429,water_draw_5,element_on,observed,"{""real_power_watts"":5395.308}"
+2026-11-27T21:08:25.765-08:00,10341.765,water_draw_5,element_cut_out,observed,"{""power_before_watts"":5401.698,""power_after_watts"":372.751}"
+2026-11-27T21:08:25.767-08:00,10341.768,water_draw_5,draw_release,released,"{""trigger"":""element_cut_out"",""power_before_watts"":5401.698,""power_after_watts"":372.751,""temperature_condition"":""assumed_not_measured""}"
+2026-11-27T21:08:25.775-08:00,10341.775,water_draw_5,water_draw_started,started,"{""pid"":14770,""draw_type"":""fhr temp drop"",""target_volume_gal"":null,""temp_drop_f"":15.0}"
+2026-11-27T21:13:42.395-08:00,10658.396,water_draw_5,water_draw_completed,ok,"{""return_code"":0}"
+2026-11-27T21:13:42.397-08:00,10658.398,water_draw_5,draw_recovery,waiting,"{""final"":true,""phase"":""heating""}"
+2026-11-28T00:03:50.110-08:00,20866.111,,draw_recovery_phase,observing,"{""operational_state"":0}"
+2026-11-28T00:33:50.195-08:00,22666.196,,dependent_test_end,triggered,{}
+2026-11-28T00:33:50.198-08:00,22666.198,,cta_return_to_normal,requested,{}
+2026-11-28T00:33:53.066-08:00,22669.067,,cta_return_to_normal,completed,"{""return_code"":0}"
+2026-11-28T00:33:53.099-08:00,22669.099,,power_monitor_shutdown,stopped,{}
+2026-11-28T00:33:53.099-08:00,22669.100,,run_finished,completed,{}

@@ -1,0 +1,3 @@
+phase,timestamp_pacific,time_after_command,time_after_previous,milestone,observation,source
+Normal,2026-11-28 18:49:16.932000,0:00,0:00,Command accepted,Accepted,CTA
+Normal,2026-11-28 18:49:19.420000,0:02,0:02,Expected operational state not observed,Expected 0 or 1,CTA state poll

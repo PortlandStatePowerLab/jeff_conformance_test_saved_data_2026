@@ -1,0 +1,3 @@
+WATER_DRAW_READY {"event_id": "water_draw_2", "output_csv": "/home/pi/conformance_testing_team_fhr/saved_data/conformance_runs/WH-2/FHR-Normal-DOE_2026_11_27_181547_PST/water_draw_2.csv", "timestamp_pacific": "2026-11-27T20:09:21.551-08:00", "draw_type": "temp_drop", "temp_set_f": 125.0, "temp_drop_f": 15.0, "stop_rule": "peak", "stop_temp_f": null}
+WATER_DRAW_VALVE_OPEN {"event_id": "water_draw_2", "timestamp_pacific": "2026-11-27T20:09:21.551-08:00"}
+WATER_DRAW_STOPPED {"event_id": "water_draw_2", "timestamp_pacific": "2026-11-27T20:24:27.571-08:00", "stop_reason": "temperature_threshold_reached", "volume_gal": 44.0595292071591, "final_hot_temp_f": 108.48300000000005, "peak_hot_temp_f": 125.54550000000003, "stop_temp_f": 110.54550000000003, "exit_code": 0}
