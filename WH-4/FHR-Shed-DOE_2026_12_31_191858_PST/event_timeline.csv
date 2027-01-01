@@ -1,0 +1,25 @@
+phase,timestamp_pacific,time_after_command,time_after_previous,milestone,observation,source
+Normal,2026-12-31 19:19:14.913000,0:00,0:00,Command accepted,Accepted,CTA
+Normal,2026-12-31 19:19:31.399000,0:16,0:16,Expected operational state first observed,State 0: Idle Normal (expected 0 or 1),CTA state poll
+Normal,2026-12-31 19:19:31.555000,0:17,0:00,water_draw_1 started,Cut-in; max 40 min,Water draw
+Normal,2026-12-31 19:23:01,3:46,3:29,EnergyTake first changed,88 to 176 Wh,Commodity poll
+Normal,2026-12-31 19:27:02.288000,7:47,4:01,Operational state changed,State 1: Running Normal (expected),CTA state poll
+Normal,2026-12-31 19:27:02.577000,7:48,0:00,water_draw_1 completed,Measured 14.56 gal,Water draw
+Normal,2026-12-31 19:28:22.534000,9:08,1:20,Compressor ramp started,"0.93 A, 229 W (inferred)",Power monitor
+Normal,2026-12-31 19:28:25.545000,9:11,0:03,Compressor started,"1.04 A, 259 W (inferred)",Power monitor
+Normal,2026-12-31 20:35:30.808000,1:16:16,1:07:05,Operational state changed,State 0: Idle Normal (expected),CTA state poll
+Normal,2026-12-31 20:35:54.418000,1:16:40,0:24,Fan/load stopped,"0.07 A, 19 W (inferred)",Power monitor
+Normal,2026-12-31 20:40:54.744000,1:21:40,5:00,water_draw_2 released,First FHR draw: 5 min after preconditioning cut-out,Water draw
+Normal,2026-12-31 20:40:54.755000,1:21:40,0:00,water_draw_2 started,Temperature drop target 15 °F,Water draw
+Shed,2026-12-31 20:40:56.709000,0:00,0:02,Command accepted,Accepted,CTA
+Shed,2026-12-31 20:41:01.693000,0:05,0:05,Expected operational state first observed,State 4: Idle Curtailed (expected 2 or 4),CTA state poll
+Shed,2026-12-31 20:47:01,6:04,5:59,EnergyTake first changed,0 to 309 Wh,Commodity poll
+Shed,2026-12-31 21:03:31.109000,22:34,16:30,Operational state changed,State 2: Running Curtailed (expected),CTA state poll
+Shed,2026-12-31 21:05:01.114000,24:04,1:30,Compressor ramp started,"0.73 A, 173 W (inferred)",Power monitor
+Shed,2026-12-31 21:05:07.174000,24:10,0:06,Compressor started,"1.08 A, 266 W (inferred)",Power monitor
+Shed,2026-12-31 21:08:42.096000,27:45,3:35,water_draw_2 completed,Measured 50.68 gal,Water draw
+Shed,2026-12-31 21:40:56.327000,1:00:00,32:14,water_draw_auto_fhr_final released,Released,Water draw
+Shed,2026-12-31 21:40:56.338000,1:00:00,0:00,water_draw_auto_fhr_final started,FHR final draw; stop at 110.6 °F,Water draw
+Shed,2026-12-31 21:41:00.496000,1:00:04,0:04,Fan/load stopped,"0.10 A, 21 W (inferred)",Power monitor
+Shed,2026-12-31 21:41:02.033000,1:00:05,0:02,Operational state changed,State 4: Idle Curtailed (expected),CTA state poll
+Shed,2026-12-31 22:03:27.817000,1:22:31,22:26,water_draw_auto_fhr_final completed,Measured 41.97 gal,Water draw

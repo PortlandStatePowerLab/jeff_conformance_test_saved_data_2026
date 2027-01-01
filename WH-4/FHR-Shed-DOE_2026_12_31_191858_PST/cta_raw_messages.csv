@@ -1,0 +1,10 @@
+timestamp_pacific,direction,message,payload_length,payload_hex
+2026-12-31T19:19:00.233-08:00,inbound,get_set_setpoints_reply,8,03 83 00 00 03 01 14 28
+2026-12-31T19:19:25.120-08:00,inbound,get_set_setpoints_reply,8,03 83 00 00 03 01 14 28
+2026-12-31T19:19:45.616-08:00,inbound,get_set_setpoints_reply,8,03 83 00 00 03 01 14 28
+2026-12-31T20:41:07.898-08:00,inbound,get_set_setpoints_reply,8,03 83 00 00 03 01 10 68
+2026-12-31T20:41:27.168-08:00,inbound,get_set_setpoints_reply,8,03 83 00 00 03 01 10 68
+2026-12-31T21:41:08.236-08:00,inbound,get_set_setpoints_reply,8,03 83 00 00 03 01 06 40
+2026-12-31T21:41:28.506-08:00,inbound,get_set_setpoints_reply,8,03 83 00 00 03 01 06 40
+2026-12-31T22:03:38.750-08:00,inbound,get_set_setpoints_reply,8,03 83 00 00 03 01 14 28
+2026-12-31T22:03:58.716-08:00,inbound,get_set_setpoints_reply,8,03 83 00 00 03 01 14 28
