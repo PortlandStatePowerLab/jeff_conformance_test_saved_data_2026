@@ -1,0 +1,22 @@
+phase,timestamp_pacific,time_after_command,time_after_previous,milestone,observation,source
+Normal,2026-12-31 23:16:44.944000,0:00,0:00,Command accepted,Accepted,CTA
+Normal,2026-12-31 23:17:01.453000,0:17,0:17,Expected operational state first observed,State 1: Running Normal (expected 0 or 1),CTA state poll
+Normal,2026-12-31 23:19:30,2:45,2:29,EnergyTake first changed,210 to 180 Wh,Commodity poll
+Normal,2027-01-01 00:31:43.444000,1:14:58,1:12:13,Compressor stopped; fan remains on,"0.23 A, 23 W (inferred)",Power monitor
+Normal,2027-01-01 00:33:00.983000,1:16:16,1:18,Fan/load stopped,"0.00 A, 0 W (inferred)",Power monitor
+Normal,2027-01-01 00:33:01.360000,1:16:16,0:00,Operational state changed,State 0: Idle Normal (expected),CTA state poll
+Normal,2027-01-01 00:36:43.698000,1:19:59,3:42,water_draw_2 released,First FHR draw: 5 min after preconditioning cut-out,Water draw
+Normal,2027-01-01 00:36:43.707000,1:19:59,0:00,water_draw_2 started,Temperature drop target 15 °F,Water draw
+CP,2027-01-01 00:36:46.120000,0:00,0:02,Command accepted,Accepted,CTA
+CP,2027-01-01 00:37:00.646000,0:15,0:15,Expected operational state first observed,State 4: Idle Curtailed (expected 2 or 4),CTA state poll
+CP,2027-01-01 00:41:30,4:44,4:29,EnergyTake first changed,0 to 90 Wh,Commodity poll
+CP,2027-01-01 00:45:01.218000,8:15,3:31,Operational state changed,State 2: Running Curtailed (expected),CTA state poll
+CP,2027-01-01 00:45:05.355000,8:19,0:04,Fan started,"0.29 A, 32 W (inferred)",Power monitor
+CP,2027-01-01 00:45:40.621000,8:55,0:35,Compressor started,"1.93 A, 257 W (inferred)",Power monitor
+CP,2027-01-01 00:54:36.038000,17:50,8:55,water_draw_2 completed,Measured 55.90 gal,Water draw
+CP,2027-01-01 01:36:45.623000,1:00:00,42:10,water_draw_auto_fhr_final released,Released,Water draw
+CP,2027-01-01 01:36:45.632000,1:00:00,0:00,water_draw_auto_fhr_final started,FHR final draw; stop at 108.3 °F,Water draw
+CP,2027-01-01 01:36:51.028000,1:00:05,0:05,Compressor stopped; fan remains on,"0.22 A, 21 W (inferred)",Power monitor
+CP,2027-01-01 01:38:07.560000,1:01:21,1:17,Fan/load stopped,"0.00 A, 0 W (inferred)",Power monitor
+CP,2027-01-01 01:38:32.243000,1:01:46,0:25,Operational state changed,State 4: Idle Curtailed (expected),CTA state poll
+CP,2027-01-01 01:46:17.623000,1:09:32,7:45,water_draw_auto_fhr_final completed,Measured 32.85 gal,Water draw
