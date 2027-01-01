@@ -1,0 +1,5 @@
+phase,timestamp_pacific,time_after_command,time_after_previous,milestone,observation,source
+Normal,2026-12-31 22:54:22.795000,0:00,0:00,Command accepted,Accepted,CTA
+CP,2026-12-31 22:54:23.083000,0:00,0:00,Command accepted,Accepted,CTA
+Normal,2026-12-31 22:54:23.083000,0:00,0:00,Expected operational state not observed,Expected 0 or 1,CTA state poll
+CP,2026-12-31 22:54:38.600000,0:16,0:16,Expected operational state first observed,State 4: Idle Curtailed (expected 2 or 4),CTA state poll

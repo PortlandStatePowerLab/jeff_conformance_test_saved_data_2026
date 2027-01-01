@@ -1,0 +1,5 @@
+POWER_MONITOR_READY {"output_csv": "/home/pi/conformance_testing_team/saved_data/conformance_runs/WH-3/FHR-CPE-DOE_2026_12_31_225406_PST/power.csv", "timestamp_pacific": "2026-12-31T22:54:06.781-08:00"}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-31T22:54:06.784-08:00", "status": "ok", "reasons": ["initial_sample"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-31T22:55:07.203-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_RECORD {"timestamp_pacific": "2026-12-31T22:56:07.657-08:00", "status": "ok", "reasons": ["heartbeat"]}
+POWER_MONITOR_STOPPED {"output_csv": "/home/pi/conformance_testing_team/saved_data/conformance_runs/WH-3/FHR-CPE-DOE_2026_12_31_225406_PST/power.csv", "timestamp_pacific": "2026-12-31T22:56:10.791-08:00"}

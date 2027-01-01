@@ -1,0 +1,14 @@
+timestamp_pacific,test_elapsed_seconds,event_id,event,status,details
+2026-12-31T22:54:06.584-08:00,0.001,,run_created,ok,"{""run_directory"":""/home/pi/conformance_testing_team/saved_data/conformance_runs/WH-3/FHR-CPE-DOE_2026_12_31_225406_PST"",""water_output_enabled"":true,""automatic_outside_communication"":true,""outside_communication_heartbeat_enabled"":true,""controller_outside_comm_mode"":""auto""}"
+2026-12-31T22:54:06.788-08:00,0.205,,power_monitor,ready,"{""pid"":3274}"
+2026-12-31T22:54:07.812-08:00,1.229,,cta_controller,started,"{""pid"":3275}"
+2026-12-31T22:54:07.812-08:00,-14.187,,test_start_scheduled,pending,"{""test_start_pacific"":""2026-12-31T22:54:22.000-08:00""}"
+2026-12-31T22:54:07.816-08:00,-14.183,,fhr_heating,standby,"{""current_rms"":0.0}"
+2026-12-31T22:54:22.102-08:00,0.103,,test_started,ok,{}
+2026-12-31T22:54:22.103-08:00,0.104,water_draw_1,cut_in_armed,waiting_for_cta,"{""cta_event_id"":""run_normal_1"",""cta_action"":""run_normal"",""cut_in_state"":1,""cut_out_state"":0}"
+2026-12-31T22:54:22.920-08:00,0.921,water_draw_1,cut_in_waiting_for_initial_cut_out,waiting,{}
+2026-12-31T22:55:39.024-08:00,77.025,,run_error,failed,"{""error_type"":""CutInStateError"",""message"":""three consecutive unexpected OpState readings""}"
+2026-12-31T22:55:39.029-08:00,77.030,,cta_return_to_normal,requested,{}
+2026-12-31T22:56:10.789-08:00,108.790,,cta_return_to_normal,completed,"{""return_code"":0}"
+2026-12-31T22:56:10.855-08:00,108.856,,power_monitor_shutdown,stopped,{}
+2026-12-31T22:56:10.857-08:00,108.858,,run_finished,failed,{}

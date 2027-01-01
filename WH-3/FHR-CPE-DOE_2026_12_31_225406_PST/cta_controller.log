@@ -1,0 +1,158 @@
+2026-12-31 22:54:06,980 INFO  [default] link ACK received: support_datalink_messages
+2026-12-31 22:54:06,981 INFO  [default] supports data link messages
+2026-12-31 22:54:06,981 INFO  [default] Message Type Supported 08 03: supported
+2026-12-31 22:54:07,140 INFO  [default] link ACK received: max_payload_request
+2026-12-31 22:54:07,236 INFO  [default] message type supported received: 3
+2026-12-31 22:54:07,237 INFO  [default] SGD maximum payload: 256 bytes
+2026-12-31 22:54:07,428 INFO  [default] link ACK received: support_intermediate_messages
+2026-12-31 22:54:07,429 INFO  [default] supports intermediate messages
+2026-12-31 22:54:07,429 INFO  [default] Message Type Supported 08 02: supported
+2026-12-31 22:54:07,429 INFO  [default] UTC leap_table=controller expires_utc=2027-06-28T00:00:00Z days_remaining=177
+2026-12-31 22:54:07,588 INFO  [default] link ACK received: set_utc_time
+2026-12-31 22:54:07,684 INFO  [default] message type supported received: 2
+2026-12-31 22:54:07,684 INFO  [default] Set UTC Time reply: success (0)
+2026-12-31 22:54:07,876 INFO  [default] link ACK received: device_information
+2026-12-31 22:54:08,004 INFO  [default] message type supported received: 2
+2026-12-31 22:54:08,004 INFO  [default] device info response received. response code: 0 - success
+2026-12-31 22:54:08,004 INFO  [default]   CTA-2045 version: B
+2026-12-31 22:54:08,004 INFO  [default]   device type: 3 - Water Heater - Heat Pump
+2026-12-31 22:54:08,196 INFO  [default] link ACK received: get_setpoints
+2026-12-31 22:54:08,308 INFO  [default] message type supported received: 2
+2026-12-31 22:54:08,308 INFO  [default] get_setpoints: success 
+2026-12-31 22:54:08,349 INFO  [default] starting commodity service...
+2026-12-31 22:54:08,349 INFO  [default] schedule processing is enabled
+2026-12-31 22:54:08,349 INFO  [default] outside communication mode is auto (4-minute refresh)
+2026-12-31 22:54:08,500 INFO  [default] link ACK received: outside_communication
+2026-12-31 22:54:08,636 INFO  [default] app ack received
+2026-12-31 22:54:08,788 INFO  [default] link ACK received: get_commodity
+2026-12-31 22:54:08,972 INFO  [default] commodity response received. response code: 0 - success; count: 5
+2026-12-31 22:54:08,973 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-31 22:54:08,973 INFO  [default]            source: Estimated
+2026-12-31 22:54:08,973 INFO  [default]   cumulative: 465531
+2026-12-31 22:54:08,973 INFO  [default]    inst rate: 0
+2026-12-31 22:54:08,973 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-31 22:54:08,973 INFO  [default]            source: Estimated
+2026-12-31 22:54:08,973 INFO  [default]   cumulative: 2202
+2026-12-31 22:54:08,973 INFO  [default]    inst rate: not used for this commodity code
+2026-12-31 22:54:08,973 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-31 22:54:08,973 INFO  [default]            source: Estimated
+2026-12-31 22:54:08,973 INFO  [default]   cumulative: 360
+2026-12-31 22:54:08,973 INFO  [default]    inst rate: not used for this commodity code
+2026-12-31 22:54:08,973 INFO  [default] commodity code: 10 - Advanced load up total energy storage/take capacity (W-hr)
+2026-12-31 22:54:08,973 INFO  [default]            source: Estimated
+2026-12-31 22:54:08,973 INFO  [default]   cumulative: 2412
+2026-12-31 22:54:08,973 INFO  [default]    inst rate: not used for this commodity code
+2026-12-31 22:54:08,973 INFO  [default] commodity code: 11 - Advanced load up present energy storage/take capacity (W-hr)
+2026-12-31 22:54:08,973 INFO  [default]            source: Estimated
+2026-12-31 22:54:08,973 INFO  [default]   cumulative: 570
+2026-12-31 22:54:08,973 INFO  [default]    inst rate: not used for this commodity code
+2026-12-31 22:54:09,124 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-31 22:54:09,412 INFO  [default] link ACK received: query_operational_state
+2026-12-31 22:54:09,564 INFO  [default] operational state received: 0
+
+Press Enter for a list of commands
+B- Reboot SGD (requires confirmation)
+a- Advanced Loadup
+C- Get all commodities
+H- Discover supported commodities and update intervals
+J- Read one commodity (diagnostic)
+c- Critical Peak Event
+e- End shed/Normal
+g- Grid Emergency
+G- Grid Guidance
+h- Request Simple Time Sync on the hour
+n- Pending Event Time
+N- Pending Event Type or cancel notice
+l- Loadup
+o- Outside Communication
+p- Request power level
+r- Present relative price
+R- Present and next relative price group
+s- Shed
+f- Get temperature offset
+F- Set temperature offset
+y- Start autonomous cycling now
+Y- Terminate autonomous cycling
+t- Get present temperature
+b- Read temperature setpoints and current offset
+m- Get User Preference Level
+M- Set User Preference Level
+d- Get Activation Status
+D- Set Activation Status (authorized use only)
+k- Get Tier
+K- Set Tier
+i- Get SGD efficiency level
+I- Set SGD efficiency level
+j- Get temperature setpoints
+w- Set temperature setpoints
+u- Customer Override
+v- Set a capability bit (0-8)
+x- Clear a capability bit (0-8)
+z- Quit and return operation to normal
+q- Quit
+enter choice: 1798786462,e,0 (DISPATCHING)
+run_normal
+2026-12-31 22:54:22,642 INFO  [default] link ACK received: run_normal
+2026-12-31 22:54:22,794 INFO  [default] app ack received
+1798786462,c,0 (DISPATCHING)
+critical_peak
+2026-12-31 22:54:22,946 INFO  [default] link ACK received: critical_peak
+2026-12-31 22:54:23,082 INFO  [default] app ack received
+2026-12-31 22:54:33,248 INFO  [default] link ACK received: get_setpoints
+2026-12-31 22:54:33,360 INFO  [default] message type supported received: 2
+2026-12-31 22:54:33,360 INFO  [default] get_setpoints: success 
+2026-12-31 22:54:38,463 INFO  [default] link ACK received: query_operational_state
+2026-12-31 22:54:38,599 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-31 22:54:53,676 INFO  [default] link ACK received: get_setpoints
+2026-12-31 22:54:53,788 INFO  [default] message type supported received: 2
+2026-12-31 22:54:53,788 INFO  [default] get_setpoints: success 
+2026-12-31 22:55:08,906 INFO  [default] link ACK received: get_commodity
+2026-12-31 22:55:09,090 INFO  [default] commodity response received. response code: 0 - success; count: 5
+2026-12-31 22:55:09,091 INFO  [default] commodity code: 0 - Electricity consumed (W & W-hr)
+2026-12-31 22:55:09,091 INFO  [default]            source: Estimated
+2026-12-31 22:55:09,091 INFO  [default]   cumulative: 465531
+2026-12-31 22:55:09,091 INFO  [default]    inst rate: 0
+2026-12-31 22:55:09,091 INFO  [default] commodity code: 6 - Total energy storage/take capacity (W-hr)
+2026-12-31 22:55:09,091 INFO  [default]            source: Estimated
+2026-12-31 22:55:09,091 INFO  [default]   cumulative: 2202
+2026-12-31 22:55:09,092 INFO  [default]    inst rate: not used for this commodity code
+2026-12-31 22:55:09,092 INFO  [default] commodity code: 7 - Present energy storage/take capacity (W-hr)
+2026-12-31 22:55:09,092 INFO  [default]            source: Estimated
+2026-12-31 22:55:09,092 INFO  [default]   cumulative: 360
+2026-12-31 22:55:09,092 INFO  [default]    inst rate: not used for this commodity code
+2026-12-31 22:55:09,092 INFO  [default] commodity code: 10 - Advanced load up total energy storage/take capacity (W-hr)
+2026-12-31 22:55:09,092 INFO  [default]            source: Estimated
+2026-12-31 22:55:09,092 INFO  [default]   cumulative: 2412
+2026-12-31 22:55:09,092 INFO  [default]    inst rate: not used for this commodity code
+2026-12-31 22:55:09,093 INFO  [default] commodity code: 11 - Advanced load up present energy storage/take capacity (W-hr)
+2026-12-31 22:55:09,093 INFO  [default]            source: Estimated
+2026-12-31 22:55:09,093 INFO  [default]   cumulative: 570
+2026-12-31 22:55:09,093 INFO  [default]    inst rate: not used for this commodity code
+2026-12-31 22:55:09,242 WARN  [default] link NAK received for get_present_temperature. Reason: Request not supported (0x7)
+2026-12-31 22:55:09,530 INFO  [default] link ACK received: query_operational_state
+2026-12-31 22:55:09,682 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+2026-12-31 22:55:38,789 INFO  [default] link ACK received: query_operational_state
+2026-12-31 22:55:38,925 INFO  [default] operational state received: 4
+
+Press Enter for a list of commands
+Returning state to normal...
+2026-12-31 22:55:39,972 INFO  [default] link ACK received: run_normal
+2026-12-31 22:55:40,124 INFO  [default] app ack received
+Querying operational state after normal command...
+2026-12-31 22:55:42,180 INFO  [default] link ACK received: query_operational_state
+2026-12-31 22:55:42,316 INFO  [default] operational state received: 0
+Shutdown: checking temperature settings 10 seconds after Run Normal...
+2026-12-31 22:55:50,179 INFO  [default] link ACK received: get_setpoints
+2026-12-31 22:55:50,291 INFO  [default] message type supported received: 2
+2026-12-31 22:55:50,291 INFO  [default] get_setpoints: success 
+Shutdown: checking temperature settings 30 seconds after Run Normal...
+2026-12-31 22:56:10,223 INFO  [default] link ACK received: get_setpoints
+2026-12-31 22:56:10,319 INFO  [default] message type supported received: 2
+2026-12-31 22:56:10,320 INFO  [default] get_setpoints: success 
+Reporting outside communication disconnected...
+2026-12-31 22:56:10,511 INFO  [default] link ACK received: outside_communication
+2026-12-31 22:56:10,647 INFO  [default] app ack received
