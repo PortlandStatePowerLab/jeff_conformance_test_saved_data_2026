@@ -1,6 +1,0 @@
-timestamp_pacific,direction,message,payload_length,payload_hex
-2026-12-31T22:54:08.308-08:00,inbound,get_set_setpoints_reply,8,03 83 00 00 03 00 00 8F
-2026-12-31T22:54:33.360-08:00,inbound,get_set_setpoints_reply,8,03 83 00 00 03 00 00 8F
-2026-12-31T22:54:53.788-08:00,inbound,get_set_setpoints_reply,8,03 83 00 00 03 00 00 8F
-2026-12-31T22:55:50.291-08:00,inbound,get_set_setpoints_reply,8,03 83 00 00 03 00 00 8F
-2026-12-31T22:56:10.319-08:00,inbound,get_set_setpoints_reply,8,03 83 00 00 03 00 00 8F
